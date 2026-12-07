@@ -20,6 +20,10 @@ The core packages for Chimera CSX, one folder per release:
   Sega Model 2 and Model 1: 77 packages, the four changed files in
   `1.5.3Cores` and the rest read from the earlier folders. It is for release
   1.5.3, whose roster names the three cores and Supermodel's three boards.
+* `1.7.1Cores` - the 1.5.3 set with two packages at the newest nightly published
+  on 2026-12-06: 77 packages, the two changed files in `1.7.1Cores` and the
+  rest read from the earlier folders. It is for release 1.7.1, the first that
+  reads ares' new Mega CD BIOS entry.
 
 Every folder here holds the `.chimeraCore` files the cores' own repositories
 published, unmodified. Nothing here is rebuilt, renamed or repacked, so a
@@ -33,7 +37,8 @@ where that folder is and lists what it found.
 
 Use `1.0.0Cores` with Chimera CSX 1.0.0 and 1.1.0, `1.2.0Cores` with 1.2.0
 and 1.3.x, `1.4.0Cores` with 1.4.0, `1.4.1Cores` with 1.4.1 to 1.4.3,
-`1.5.0Cores` with 1.5.0 to 1.5.2, and `1.5.3Cores` with 1.5.3 and later. 1.5.0
+`1.5.0Cores` with 1.5.0 to 1.5.2, `1.5.3Cores` with 1.5.3 to 1.7.0, and
+`1.5.3Cores` together with `1.7.1Cores` with 1.7.1 and later. 1.5.0
 is the first release whose roster names fheroes2 and TheXTech, and 1.5.3 the
 first whose roster names OpenGMK, XaviXEmu and OpenSurge and Supermodel's
 Model 2 and Model 1; 1.4.3 opens the three new packages as it opens any other.
@@ -361,6 +366,27 @@ Export Save Data does the same job.
 | [OpenSurge](https://github.com/ToolAssisted-run/chimera-core-opensurge) | Open Surge Engine | 2026-11-21 | <sub>[opensurge-2f0e2e70aee5fcb3dcfea25ac0053cdc5a37febb-x86_64.chimeraCore](1.5.3Cores/opensurge-2f0e2e70aee5fcb3dcfea25ac0053cdc5a37febb-x86_64.chimeraCore)</sub> |
 | [Supermodel](https://github.com/ToolAssisted-run/chimera-core-supermodel) | Model3, Model2, Model1 | 2026-11-21 | <sub>[supermodel-87c384079e5f9d54d2ef1cf80b525600a95f3c9f-x86_64.chimeraCore](1.5.3Cores/supermodel-87c384079e5f9d54d2ef1cf80b525600a95f3c9f-x86_64.chimeraCore)</sub> |
 
+## 1.7.1Cores
+
+77 packages: the 1.5.3 set with two packages at the newest nightly published on
+2026-12-06. ares is refreshed because its Mega CD BIOS entry changed: the
+package now takes any dump of the size that BIOS has, and names the dumps it
+knows instead of refusing one it does not recognise. Chimera CSX 1.7.1 is the
+first release that reads that entry, so 1.7.0 and earlier refuse this package.
+MAME Home Systems adds the Super A'Can. Its index is
+[cores-1.7.1.json](cores-1.7.1.json).
+
+The 75 packages the index names in `1.2.0Cores/`, `1.4.0Cores/`, `1.4.1Cores/`,
+`1.5.0Cores/` and `1.5.3Cores/` are the files this set was checked with; the two
+files it replaces are in `1.7.1Cores/`. Copy the 75 files the index names into
+`Cores` together. Cemu and ScummVM are the same two files as before and stay in
+[the 1.2.0Cores-oversize release](https://github.com/CloakTheLurker/chimera-csx-cores/releases/tag/1.2.0Cores-oversize).
+
+| Core | Systems | Nightly | Package |
+|---|---|---|---|
+| [ares](https://github.com/ToolAssisted-run/chimera-core-ares) | N64, N64DD, NES, GEN, SMS, GG, SG, A26, MYV, GB, GBC, WS, WSC, ZXS, GBA, CV, MSX, PS1, A52, NGP, NGPC, NG, SFC, 32X, MSX2, MCD, PCE, SGX, MCD32X, PCECD | 2026-12-06 | <sub>[ares-c32898e2ffb77db2ef41013eae8f1efc03728a5f-x86_64.chimeraCore](1.7.1Cores/ares-c32898e2ffb77db2ef41013eae8f1efc03728a5f-x86_64.chimeraCore)</sub> |
+| [MAME Home Systems](https://github.com/ToolAssisted-run/chimera-core-mamehome) | A78, INTV, VEC, O2, ChannelF, AmstradCPC, TI83, BBC, SuperACan | 2026-12-06 | <sub>[mamehome-ed391499d44fbed307997c91bdb04e706a087445-x86_64.chimeraCore](1.7.1Cores/mamehome-ed391499d44fbed307997c91bdb04e706a087445-x86_64.chimeraCore)</sub> |
+
 ## Checked
 
 Every file's SHA-256 equals the digest GitHub recorded for its release asset.
@@ -394,6 +420,15 @@ Against the Chimera CSX 1.5.0 release, on 2026-11-23, the package contract
 tests pass 26 of 26 on the 74 packages published before 2026-11-20. The code
 under test was the release's own `dll` folder and natives; the test program
 came from the working tree, and no game was run.
+
+Against the Chimera CSX 1.7.0 working tree with the change from issue 725 - a
+package may take any BIOS of its size and name its dumps - on 2026-12-07, the
+package and mnemonic contract tests pass 28 of 28 on the two files in
+`1.7.1Cores`, with none failed and none skipped: both are read, both become a
+factory, ares names its 30 systems and MAME Home Systems its nine, and every
+BIOS dump a package declares is legible. The 75 files in the earlier folders
+were not checked again, and neither were Cemu and ScummVM, the same files
+checked with `1.2.0Cores`.
 
 ## Licenses
 
