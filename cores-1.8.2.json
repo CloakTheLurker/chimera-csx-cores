@@ -1,0 +1,2305 @@
+{
+  "formatVersion": 1,
+  "chimeraCsx": "1.8.2",
+  "directory": "1.2.0Cores + 1.4.0Cores + 1.4.1Cores + 1.5.0Cores + 1.5.3Cores + 1.7.1Cores + 1.8.2Cores",
+  "latestNightlyOn": "2026-12-12",
+  "generated": "2026-12-12",
+  "packages": 82,
+  "note": "Every core at its latest nightly on 2026-12-12. 1.8.2Cores holds the 78 packages that changed since the 1.7.1 set, plus qemu, uzdoom, odin, mgba and codenameengine, which join the roster; ruffle and dsda did not change and stay in 1.2.0Cores. Cemu and ScummVM are above GitHub's 100 MB file limit and are attached to the 1.8.2Cores-oversize release. file and assetUrl say where each package is.",
+  "cores": [
+    {
+      "id": "quickernes",
+      "rosterName": "quickerNES",
+      "packageName": "quickerNES",
+      "systems": [
+        {
+          "id": "NES",
+          "name": "Nintendo Entertainment System"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-quickernes",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:45:53Z",
+      "commit": "c797e738b396b9c3f961ed76345d288dea5261d4",
+      "versionDate": "2026-12-11T14:11:44Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/quickernes-c797e738b396b9c3f961ed76345d288dea5261d4-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 479969,
+      "sha256": "e8523dec3c5403c6bad4f9463a0d042ed2b5c301fd3cbd89bb437d39128c03a8",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-quickernes/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "quickerneshawk",
+      "rosterName": "QuickerNesHawk",
+      "packageName": "QuickerNesHawk",
+      "systems": [
+        {
+          "id": "NES",
+          "name": "Nintendo Entertainment System"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-neshawk",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:57:56Z",
+      "commit": "caa08140ebd2d82b57664bb2946fdf9416f7e3a6",
+      "versionDate": "2026-12-11T14:23:07Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/quickerneshawk-caa08140ebd2d82b57664bb2946fdf9416f7e3a6-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 460175,
+      "sha256": "4066e0bb727913b368a5036c1fdaacfe3c8da5082086debde5bd2f1d1129acd2",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-neshawk/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "mesen",
+      "rosterName": "Mesen",
+      "packageName": "Mesen",
+      "systems": [
+        {
+          "id": "NES",
+          "name": "Nintendo Entertainment System"
+        },
+        {
+          "id": "SNES",
+          "name": "Super NES / Super Famicom"
+        },
+        {
+          "id": "SGB",
+          "name": "Super Game Boy"
+        },
+        {
+          "id": "GB",
+          "name": "Game Boy"
+        },
+        {
+          "id": "GBC",
+          "name": "Game Boy Color"
+        },
+        {
+          "id": "GBA",
+          "name": "Game Boy Advance"
+        },
+        {
+          "id": "PCE",
+          "name": "PC Engine / TurboGrafx-16"
+        },
+        {
+          "id": "SGX",
+          "name": "SuperGrafx"
+        },
+        {
+          "id": "PCECD",
+          "name": "PC Engine CD"
+        },
+        {
+          "id": "SMS",
+          "name": "Master System"
+        },
+        {
+          "id": "GG",
+          "name": "Game Gear"
+        },
+        {
+          "id": "SG",
+          "name": "SG-1000"
+        },
+        {
+          "id": "CV",
+          "name": "ColecoVision"
+        },
+        {
+          "id": "WS",
+          "name": "WonderSwan"
+        },
+        {
+          "id": "WSC",
+          "name": "WonderSwan Color"
+        },
+        {
+          "id": "PCV2",
+          "name": "Pocket Challenge V2"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-mesen",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:56:37Z",
+      "commit": "db02af668a57c55990db97edd6469c5fea04bf23",
+      "versionDate": "2026-12-11T17:02:16Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/mesen-db02af668a57c55990db97edd6469c5fea04bf23-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 4541742,
+      "sha256": "166d1aad3bd1c27fdbd2f207d7b752450c9d18bc63c967b75eaf042c301965e1",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-mesen/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "gpgx",
+      "rosterName": "Genesis Plus GX",
+      "packageName": "Genesis Plus GX",
+      "systems": [
+        {
+          "id": "GEN",
+          "name": "Mega Drive / Genesis"
+        },
+        {
+          "id": "SMS",
+          "name": "Master System"
+        },
+        {
+          "id": "GG",
+          "name": "Game Gear"
+        },
+        {
+          "id": "SG",
+          "name": "SG-1000"
+        },
+        {
+          "id": "PICO",
+          "name": "Sega Pico"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-gpgx",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:42:27Z",
+      "commit": "482553bd319093bbbf2ac26e3c74363529e3b6fa",
+      "versionDate": "2026-12-11T16:05:31Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/gpgx-482553bd319093bbbf2ac26e3c74363529e3b6fa-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 920297,
+      "sha256": "e66ad1eac9de64504a5a5ca509268b133415050a51fea991c21e7210ac037cab",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-gpgx/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "snes9x",
+      "rosterName": "Snes9x",
+      "packageName": "Snes9x",
+      "systems": [
+        {
+          "id": "SNES",
+          "name": "Super Nintendo"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-snes9x",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:58:22Z",
+      "commit": "0b4ce2c8c2b77880d386d3d7dd2a0b4aa5034c83",
+      "versionDate": "2026-12-11T16:05:31Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/snes9x-0b4ce2c8c2b77880d386d3d7dd2a0b4aa5034c83-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1220000,
+      "sha256": "ead2c60154267c5c5d9887f5037e190eef9d0b2782f49254c2875f716ec287c6",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-snes9x/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "bsnes115",
+      "rosterName": "bsnes v115",
+      "packageName": "bsnes v115",
+      "systems": [
+        {
+          "id": "SNES",
+          "name": "Super Nintendo"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-bsnes115",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:28:25Z",
+      "commit": "46b6d283480183fee8708556bc2449f0955d0e2f",
+      "versionDate": "2026-12-11T16:05:31Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/bsnes115-46b6d283480183fee8708556bc2449f0955d0e2f-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1104945,
+      "sha256": "b77f850cb0168c110a479d001eb338ec02b6c12838dd9e19bcd04b0376443a5d",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-bsnes115/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "stella",
+      "rosterName": "Stella",
+      "packageName": "Stella",
+      "systems": [
+        {
+          "id": "A26",
+          "name": "Atari 2600"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-stella",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:03:52Z",
+      "commit": "3f3948898ac7b9111dc73819066c8e6a840886dd",
+      "versionDate": "2026-12-11T16:05:31Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/stella-3f3948898ac7b9111dc73819066c8e6a840886dd-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 2267199,
+      "sha256": "248271cbd14aca993c02d8f96009c083d3a7febf5f12932d45d738ecd134d61d",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-stella/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "opera",
+      "rosterName": "Opera",
+      "packageName": "Opera",
+      "systems": [
+        {
+          "id": "3DO",
+          "name": "3DO Interactive Multiplayer"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-opera",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T13:51:30Z",
+      "commit": "d466371d294580c6e956cd29f37ea00e8daf1f12",
+      "versionDate": "2026-11-28T05:56:35Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/opera-d466371d294580c6e956cd29f37ea00e8daf1f12-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 368435,
+      "sha256": "857a5eeedd43d64ba835199613e6e326e7d957017bea72c7fd583f1a51d47465",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-opera/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "dosbox-x",
+      "rosterName": "DOSBox-X",
+      "packageName": "DOSBox-X",
+      "systems": [
+        {
+          "id": "DOS",
+          "name": "MS-DOS"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-dosbox-x",
+      "nightly": "nightly-2026-12-09",
+      "released": "2026-12-09T18:54:43Z",
+      "commit": "83f4813a49d164e34660adcad8f18c34787359c5",
+      "versionDate": "2026-12-09T16:06:02Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/dosbox-x-83f4813a49d164e34660adcad8f18c34787359c5-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 9679288,
+      "sha256": "2cdfa71f96192bf67f6f503e92021a82d38b7a74de2981ebc156031217c6e30c",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-dosbox-x/releases/tag/nightly-2026-12-09"
+    },
+    {
+      "id": "flycast",
+      "rosterName": "Flycast",
+      "packageName": "Flycast",
+      "systems": [
+        {
+          "id": "DC",
+          "name": "Dreamcast"
+        },
+        {
+          "id": "NAOMI",
+          "name": "Sega NAOMI"
+        },
+        {
+          "id": "NAOMI2",
+          "name": "Sega NAOMI 2"
+        },
+        {
+          "id": "AW",
+          "name": "Sammy Atomiswave"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-flycast",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T13:13:06Z",
+      "commit": "4a96b28800d9eca64dbba7a45b34c4b4d999916a",
+      "versionDate": "2026-11-28T05:56:35Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/flycast-4a96b28800d9eca64dbba7a45b34c4b4d999916a-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 34002339,
+      "sha256": "decae91958e148d56c330a4e3526bdee9ac62b4377ba92b127f89c92ad4886bc",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-flycast/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "dolphin",
+      "rosterName": "Dolphin",
+      "packageName": "Dolphin",
+      "systems": [
+        {
+          "id": "GC",
+          "name": "GameCube"
+        },
+        {
+          "id": "Wii",
+          "name": "Wii"
+        },
+        {
+          "id": "Triforce",
+          "name": "Triforce"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-dolphin",
+      "nightly": "nightly-2026-11-30",
+      "released": "2026-11-30T15:40:32Z",
+      "commit": "da838f57f874ed115c21fd0636d845d7e7269eef",
+      "versionDate": "2026-11-29T14:16:06Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/dolphin-da838f57f874ed115c21fd0636d845d7e7269eef-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 11194192,
+      "sha256": "bad40d252f35928ce4e47c7b3e7f0010cf9dc0b97581f09b7d0b0153ad34ee4a",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-dolphin/releases/tag/nightly-2026-11-30"
+    },
+    {
+      "id": "cemu",
+      "rosterName": "Cemu",
+      "packageName": "Cemu",
+      "systems": [
+        {
+          "id": "WIIU",
+          "name": "Wii U"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-cemu",
+      "nightly": "nightly-2026-12-04",
+      "released": "2026-12-04T06:34:16Z",
+      "commit": "4fad6aabde5535ef72bbdc1dad971bc1bcdaed9c",
+      "versionDate": "2026-12-03T04:19:42Z",
+      "arch": "x86_64",
+      "stored": "release-asset",
+      "file": null,
+      "assetUrl": "https://github.com/CloakTheLurker/chimera-csx-cores/releases/download/1.8.2Cores-oversize/cemu-4fad6aabde5535ef72bbdc1dad971bc1bcdaed9c-x86_64.chimeraCore",
+      "size": 124291131,
+      "sha256": "75cf20b2ee7e85236f54a5de6b14ca71ddca3ff34b3a4bf0ee43dd6d9b95a2da",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-cemu/releases/tag/nightly-2026-12-04"
+    },
+    {
+      "id": "ppsspp",
+      "rosterName": "PPSSPP",
+      "packageName": "PPSSPP",
+      "systems": [
+        {
+          "id": "PSP",
+          "name": "PlayStation Portable"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-ppsspp",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:58:41Z",
+      "commit": "7fede86cf41c72eed46200195b72abd8e09c0805",
+      "versionDate": "2026-12-11T07:38:30Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/ppsspp-7fede86cf41c72eed46200195b72abd8e09c0805-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 17327891,
+      "sha256": "05a54adcbd6845785b745b7fa50d505b599f9674e3112ef969c76ba91a77131f",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-ppsspp/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "pcsx2",
+      "rosterName": "PCSX2",
+      "packageName": "PCSX2",
+      "systems": [
+        {
+          "id": "PS2",
+          "name": "PlayStation 2"
+        },
+        {
+          "id": "NAMCO246",
+          "name": "NAMCO System 246"
+        },
+        {
+          "id": "NAMCO256",
+          "name": "NAMCO System 256"
+        },
+        {
+          "id": "NAMCOSUPER256",
+          "name": "NAMCO Super System 256"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-pcsx2",
+      "nightly": "nightly-2026-12-09",
+      "released": "2026-12-09T19:15:17Z",
+      "commit": "eaa200b389fbc0438c42db3de90a30e8a4c0f84d",
+      "versionDate": "2026-12-09T08:31:16Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/pcsx2-eaa200b389fbc0438c42db3de90a30e8a4c0f84d-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 37259931,
+      "sha256": "d8d5504fc7c6fa37668a6b8358091f714e335f4ae01d5ab47b5921fe5549f4a5",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-pcsx2/releases/tag/nightly-2026-12-09"
+    },
+    {
+      "id": "rpcs3",
+      "rosterName": "RPCS3",
+      "packageName": "RPCS3",
+      "systems": [
+        {
+          "id": "PS3",
+          "name": "PlayStation 3"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-rpcs3",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T14:26:17Z",
+      "commit": "8c3951282a51eaa76487360102a434e2013fdb42",
+      "versionDate": "2026-11-28T05:56:35Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/rpcs3-8c3951282a51eaa76487360102a434e2013fdb42-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 48137499,
+      "sha256": "1d773506d3d8c227653bf42d534d25e77c1f9da698694f9cb516798a2c99aef7",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-rpcs3/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "xemu",
+      "rosterName": "xemu",
+      "packageName": "xemu",
+      "systems": [
+        {
+          "id": "XBOX",
+          "name": "Xbox"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-xemu",
+      "nightly": "nightly-2026-12-09",
+      "released": "2026-12-09T18:45:14Z",
+      "commit": "e3b466bc2c60756fea2a23daae520493a7a62621",
+      "versionDate": "2026-12-09T04:51:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/xemu-e3b466bc2c60756fea2a23daae520493a7a62621-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 38754402,
+      "sha256": "69186a8e73db8b467cb3430262a3241dc4ffcfe4913671ec52e2f64f6ffe512b",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-xemu/releases/tag/nightly-2026-12-09"
+    },
+    {
+      "id": "eka2l1",
+      "rosterName": "EKA2L1",
+      "packageName": "EKA2L1",
+      "systems": [
+        {
+          "id": "SYMBIAN",
+          "name": "Symbian (Nokia N-Gage)"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-eka2l1",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:15:57Z",
+      "commit": "114fb2f942d812a853d302b9cec7c31981a54962",
+      "versionDate": "2026-12-11T17:58:24Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/eka2l1-114fb2f942d812a853d302b9cec7c31981a54962-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 13099300,
+      "sha256": "4cb7c437d07ce02866d556ab81820f4cb629c2815567fe1f204c116dfffcb4f9",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-eka2l1/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "ares",
+      "rosterName": "ares",
+      "packageName": "ares",
+      "systems": [
+        {
+          "id": "N64",
+          "name": "Nintendo 64"
+        },
+        {
+          "id": "N64DD",
+          "name": "Nintendo 64DD"
+        },
+        {
+          "id": "NES",
+          "name": "Nintendo Entertainment System"
+        },
+        {
+          "id": "GEN",
+          "name": "Mega Drive / Genesis"
+        },
+        {
+          "id": "SMS",
+          "name": "Master System"
+        },
+        {
+          "id": "GG",
+          "name": "Game Gear"
+        },
+        {
+          "id": "SG",
+          "name": "SG-1000"
+        },
+        {
+          "id": "A26",
+          "name": "Atari 2600"
+        },
+        {
+          "id": "MYV",
+          "name": "MyVision"
+        },
+        {
+          "id": "GB",
+          "name": "Game Boy"
+        },
+        {
+          "id": "GBC",
+          "name": "Game Boy Color"
+        },
+        {
+          "id": "WS",
+          "name": "WonderSwan"
+        },
+        {
+          "id": "WSC",
+          "name": "WonderSwan Color"
+        },
+        {
+          "id": "ZXS",
+          "name": "ZX Spectrum"
+        },
+        {
+          "id": "GBA",
+          "name": "Game Boy Advance"
+        },
+        {
+          "id": "CV",
+          "name": "ColecoVision"
+        },
+        {
+          "id": "MSX",
+          "name": "MSX"
+        },
+        {
+          "id": "PS1",
+          "name": "PlayStation"
+        },
+        {
+          "id": "A52",
+          "name": "Atari 5200"
+        },
+        {
+          "id": "NGP",
+          "name": "Neo Geo Pocket"
+        },
+        {
+          "id": "NGPC",
+          "name": "Neo Geo Pocket Color"
+        },
+        {
+          "id": "NG",
+          "name": "Neo Geo AES"
+        },
+        {
+          "id": "SFC",
+          "name": "Super Famicom / SNES"
+        },
+        {
+          "id": "32X",
+          "name": "Mega Drive 32X"
+        },
+        {
+          "id": "MSX2",
+          "name": "MSX2"
+        },
+        {
+          "id": "MCD",
+          "name": "Mega CD / Sega CD"
+        },
+        {
+          "id": "PCE",
+          "name": "PC Engine / TurboGrafx-16"
+        },
+        {
+          "id": "SGX",
+          "name": "SuperGrafx"
+        },
+        {
+          "id": "MCD32X",
+          "name": "Mega CD 32X / Sega CD 32X"
+        },
+        {
+          "id": "PCECD",
+          "name": "PC Engine CD"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-ares",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:02:06Z",
+      "commit": "ac9ca3b1c59be9de78fe568e637dceaf9ed7eb39",
+      "versionDate": "2026-12-11T18:03:30Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/ares-ac9ca3b1c59be9de78fe568e637dceaf9ed7eb39-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 6278792,
+      "sha256": "8ff2ea6f5aa2284228dd30e6fd29657422ac6b70238ae812eea7c4bef17adbfd",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-ares/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "ruffle",
+      "rosterName": "Ruffle",
+      "packageName": "Ruffle",
+      "systems": [
+        {
+          "id": "Flash",
+          "name": "Flash"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-ruffle",
+      "nightly": "nightly-2026-11-13",
+      "released": "2026-11-13T13:16:25Z",
+      "commit": "61d5d5888772526f0a4c8a5faca102d3c828a67c",
+      "versionDate": "2026-11-12T21:02:02Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.2.0Cores/ruffle-61d5d5888772526f0a4c8a5faca102d3c828a67c-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 43392642,
+      "sha256": "6afb05ab35d89d2355679ee370dc43f078f9ec429f5b13c7b0df5035ac1735e9",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-ruffle/releases/tag/nightly-2026-11-13"
+    },
+    {
+      "id": "applewin",
+      "rosterName": "AppleWin",
+      "packageName": "AppleWin",
+      "systems": [
+        {
+          "id": "AppleII",
+          "name": "Apple II"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-applewin",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:29:20Z",
+      "commit": "d9a829e9413af9fb43e9826c7a51d32c29145440",
+      "versionDate": "2026-12-11T17:02:18Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/applewin-d9a829e9413af9fb43e9826c7a51d32c29145440-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1638462,
+      "sha256": "31e4be8d1820ec2af2f7f1592343c9df08b8823709436731e4517cd9f524a1fa",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-applewin/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "pcem",
+      "rosterName": "PCem",
+      "packageName": "PCem",
+      "systems": [
+        {
+          "id": "PC",
+          "name": "IBM PC compatible"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-pcem",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:26:34Z",
+      "commit": "4b7e34b1699db00ceac17fc21a55893ca4dc8ba2",
+      "versionDate": "2026-12-11T17:11:08Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/pcem-4b7e34b1699db00ceac17fc21a55893ca4dc8ba2-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 2178791,
+      "sha256": "f3d186da2b2f29138af243cdbd108f6d21972c1cac6122a340c069abba487a49",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-pcem/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "86box",
+      "rosterName": "86Box",
+      "packageName": "86Box",
+      "systems": [
+        {
+          "id": "PC",
+          "name": "IBM PC compatible"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-86box",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:31:36Z",
+      "commit": "d1aaedd33bf81ebc54d6f4ba4e4a94ca19249390",
+      "versionDate": "2026-12-11T18:19:56Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/86box-d1aaedd33bf81ebc54d6f4ba4e4a94ca19249390-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 3560496,
+      "sha256": "0a10b2774293b0fcc037e171fef83fdb3d9d3f43ead3669fb6d484e1138eecce",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-86box/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "qemu",
+      "rosterName": "QEMU",
+      "packageName": "QEMU",
+      "systems": [
+        {
+          "id": "PC",
+          "name": "IBM PC compatible"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-qemu",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:27:23Z",
+      "commit": "5f3f2e55fbb7377ad08ea79ae0a8fdcf3495c72f",
+      "versionDate": "2026-12-11T19:14:20Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/qemu-5f3f2e55fbb7377ad08ea79ae0a8fdcf3495c72f-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 24831425,
+      "sha256": "58cb73d2fe2d341645718ec757a0a1bbc05c314f3c5466badffcb2b79a2d5a68",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-qemu/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "fbneo",
+      "rosterName": "FBNeo",
+      "packageName": "FBNeo",
+      "systems": [
+        {
+          "id": "CPS1",
+          "name": "Capcom CPS-1"
+        },
+        {
+          "id": "CPS2",
+          "name": "Capcom CPS-2"
+        },
+        {
+          "id": "CPS3",
+          "name": "Capcom CPS-3"
+        },
+        {
+          "id": "NEOGEO",
+          "name": "SNK Neo Geo MVS"
+        },
+        {
+          "id": "SYS16",
+          "name": "Sega System 16"
+        },
+        {
+          "id": "NEOCD",
+          "name": "SNK Neo Geo CD"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-fbneo",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:42:38Z",
+      "commit": "da2250a1a6a9f97c8975f1f4d744df0c79bd7aa0",
+      "versionDate": "2026-12-11T15:14:35Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/fbneo-da2250a1a6a9f97c8975f1f4d744df0c79bd7aa0-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 2315025,
+      "sha256": "d19e94a1aa6db52baf33c007fba3ffaf4608fb2ee657955e24b6cd0ada942e35",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-fbneo/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "azahar",
+      "rosterName": "Azahar",
+      "packageName": "Azahar",
+      "systems": [
+        {
+          "id": "3DS",
+          "name": "Nintendo 3DS"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-azahar",
+      "nightly": "nightly-2026-12-04",
+      "released": "2026-12-04T05:52:23Z",
+      "commit": "fe0672e9b22c810743d7db14494a6ea1d208f006",
+      "versionDate": "2026-12-03T01:08:24Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/azahar-fe0672e9b22c810743d7db14494a6ea1d208f006-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 10536078,
+      "sha256": "0efa03f48a4cc8959ef03fbe82c626ae72628ad69bef9b0db19ae9daee632349",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-azahar/releases/tag/nightly-2026-12-04"
+    },
+    {
+      "id": "x68k",
+      "rosterName": "MAME X68000",
+      "packageName": "MAME X68000",
+      "systems": [
+        {
+          "id": "X68000",
+          "name": "Sharp X68000"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-x68k",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:18:43Z",
+      "commit": "58643f993dda1ac74e40e59c8519f5bede31bfad",
+      "versionDate": "2026-12-11T16:18:55Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/x68k-58643f993dda1ac74e40e59c8519f5bede31bfad-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 11423584,
+      "sha256": "67872bde15b9f86f88f8b9090a9f209d17cacedf3cafa0267320855dfd328afa",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-x68k/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "touchhle",
+      "rosterName": "touchHLE",
+      "packageName": "touchHLE",
+      "systems": [
+        {
+          "id": "iOS",
+          "name": "iPhone OS"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-touchhle",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:46:00Z",
+      "commit": "1c858e15d36d983ffbf130a675f6be42398e66df",
+      "versionDate": "2026-12-11T17:58:24Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/touchhle-1c858e15d36d983ffbf130a675f6be42398e66df-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 22875361,
+      "sha256": "b2cee920756d32a2855de5f3db6018dda3cbb48be7613c24f9be8bf24a47da02",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-touchhle/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "freej2me",
+      "rosterName": "FreeJ2ME-Plus",
+      "packageName": "FreeJ2ME-Plus",
+      "systems": [
+        {
+          "id": "J2ME",
+          "name": "J2ME (Java phones)"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-freej2me",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T00:27:43Z",
+      "commit": "205c41b1a1562d1053dc56d5cea1a502aa618419",
+      "versionDate": "2026-12-11T17:58:24Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/freej2me-205c41b1a1562d1053dc56d5cea1a502aa618419-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 64341631,
+      "sha256": "93966e0b7b3ea9673b97ceb5b3f54ad0473eb9240bf381dcdd9b4f26399428b1",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-freej2me/releases/tag/nightly-2026-12-12"
+    },
+    {
+      "id": "vita3k",
+      "rosterName": "Vita3K",
+      "packageName": "Vita3K",
+      "systems": [
+        {
+          "id": "PSV",
+          "name": "PlayStation Vita"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-vita3k",
+      "nightly": "nightly-2026-12-03",
+      "released": "2026-12-03T04:49:02Z",
+      "commit": "fb59cbc63e9de4b52d2de9347d4c643ecf59364f",
+      "versionDate": "2026-12-02T11:31:17Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/vita3k-fb59cbc63e9de4b52d2de9347d4c643ecf59364f-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 13281434,
+      "sha256": "cf9d73eebbf23005df3810fcab2612340f489a55c124e917d0dd34005506d615",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-vita3k/releases/tag/nightly-2026-12-03"
+    },
+    {
+      "id": "duckstation",
+      "rosterName": "DuckStation",
+      "packageName": "DuckStation",
+      "systems": [
+        {
+          "id": "PS1",
+          "name": "PlayStation"
+        },
+        {
+          "id": "NAMCOS11",
+          "name": "Namco System 11"
+        },
+        {
+          "id": "KONAMIGQ",
+          "name": "Konami GQ"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-duckstation",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:34:44Z",
+      "commit": "ab9e9001c0a5a627ee62e82c11d89d8e15c081a1",
+      "versionDate": "2026-12-11T16:19:02Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/duckstation-ab9e9001c0a5a627ee62e82c11d89d8e15c081a1-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 37838269,
+      "sha256": "8cf75ff988f924765f9ce7056a618e5a32cfe57a59c03d966f15bd89a146ef8b",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-duckstation/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "xenia",
+      "rosterName": "Xenia",
+      "packageName": "Xenia",
+      "systems": [
+        {
+          "id": "X360",
+          "name": "Xbox 360"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-xenia",
+      "nightly": "nightly-2026-12-02",
+      "released": "2026-12-02T00:35:24Z",
+      "commit": "cd1f953db2d4a5694879ad7fba217a4af172a5f7",
+      "versionDate": "2026-12-01T05:15:16Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/xenia-cd1f953db2d4a5694879ad7fba217a4af172a5f7-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 8479662,
+      "sha256": "28d18199f083d36d5b78bf8b327dd83252f2d9737e87bf130d41288c047de562",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-xenia/releases/tag/nightly-2026-12-02"
+    },
+    {
+      "id": "zeebx",
+      "rosterName": "Zeebx",
+      "packageName": "Zeebx",
+      "systems": [
+        {
+          "id": "ZEEBO",
+          "name": "Zeebo"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-zeebx",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:08:35Z",
+      "commit": "2014f606a276a6677bd60c76ddd4ac77d07156fb",
+      "versionDate": "2026-12-11T16:02:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/zeebx-2014f606a276a6677bd60c76ddd4ac77d07156fb-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 8151020,
+      "sha256": "bd579f99ae01478e7fa4e1ecf6f743d5d68e65afc5fd5af7183bb833e1eb9f61",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-zeebx/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "cadmium",
+      "rosterName": "Cadmium",
+      "packageName": "Cadmium",
+      "systems": [
+        {
+          "id": "CHIP8",
+          "name": "CHIP-8"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-cadmium",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:23:56Z",
+      "commit": "c6bc50298a0423bdf02f18c8c4389f5a2e28ce1e",
+      "versionDate": "2026-12-11T15:19:15Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/cadmium-c6bc50298a0423bdf02f18c8c4389f5a2e28ce1e-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1420574,
+      "sha256": "c942fe04e4013e9b26a17dd7137fb11108af59b82d83d2057d6cafab64162632",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-cadmium/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "fuse",
+      "rosterName": "Fuse",
+      "packageName": "Fuse",
+      "systems": [
+        {
+          "id": "ZXS",
+          "name": "ZX Spectrum"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-fuse",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:24:14Z",
+      "commit": "28d9f01f63ff3abfe290b42c0b9e46d2b775bc6a",
+      "versionDate": "2026-12-11T16:21:28Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/fuse-28d9f01f63ff3abfe290b42c0b9e46d2b775bc6a-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 912817,
+      "sha256": "969157f08dc53f40df23bff977a8c49f8356a51f16f382482cbdd3d722828e86",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-fuse/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "zesarux",
+      "rosterName": "ZEsarUX",
+      "packageName": "ZEsarUX",
+      "systems": [
+        {
+          "id": "ZXN",
+          "name": "ZX Spectrum Next"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-zesarux",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:34:43Z",
+      "commit": "58e748d31b6a58260e706b25679285ada8d44bee",
+      "versionDate": "2026-12-11T16:49:21Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/zesarux-58e748d31b6a58260e706b25679285ada8d44bee-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 2024303,
+      "sha256": "39288200b0c74a83c11eeeb7cd801c8decd8e5575f24fce755e2b6466df3cc52",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-zesarux/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "mame",
+      "rosterName": "MAME",
+      "packageName": "MAME",
+      "systems": [
+        {
+          "id": "ARCADE",
+          "name": "Arcade"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-mame",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T23:43:01Z",
+      "commit": "9528242dd6e40d16fdc1d4d6805782c66d301c13",
+      "versionDate": "2026-12-11T16:31:29Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/mame-9528242dd6e40d16fdc1d4d6805782c66d301c13-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 79548409,
+      "sha256": "a9b6895fa83d970af5c0442b4f08ca792162916cae7588b332b9245f059b9754",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-mame/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "mamehome",
+      "rosterName": "MAME Home Systems",
+      "packageName": "MAME Home Systems",
+      "systems": [
+        {
+          "id": "A78",
+          "name": "Atari 7800"
+        },
+        {
+          "id": "INTV",
+          "name": "Intellivision"
+        },
+        {
+          "id": "VEC",
+          "name": "Vectrex"
+        },
+        {
+          "id": "O2",
+          "name": "Odyssey 2 / Videopac"
+        },
+        {
+          "id": "ChannelF",
+          "name": "Channel F"
+        },
+        {
+          "id": "AmstradCPC",
+          "name": "Amstrad CPC"
+        },
+        {
+          "id": "TI83",
+          "name": "TI-83"
+        },
+        {
+          "id": "BBC",
+          "name": "BBC Micro"
+        },
+        {
+          "id": "SuperACan",
+          "name": "Super A'Can"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-mamehome",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T01:27:57Z",
+      "commit": "ca39e4eb9c8074c6b5bb48ad542dca4f6a7a341b",
+      "versionDate": "2026-12-11T16:26:18Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/mamehome-ca39e4eb9c8074c6b5bb48ad542dca4f6a7a341b-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 18816825,
+      "sha256": "4add02b3f2e178b2f1a4180618ddbc3351a1188a80a105980126bdf48e9f1575",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-mamehome/releases/tag/nightly-2026-12-12"
+    },
+    {
+      "id": "mednafen",
+      "rosterName": "Mednafen",
+      "packageName": "Mednafen",
+      "systems": [
+        {
+          "id": "SAT",
+          "name": "Sega Saturn"
+        },
+        {
+          "id": "VB",
+          "name": "Virtual Boy"
+        },
+        {
+          "id": "PCFX",
+          "name": "PC-FX"
+        },
+        {
+          "id": "LYNX",
+          "name": "Atari Lynx"
+        },
+        {
+          "id": "STV",
+          "name": "Sega ST-V"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-mednafen",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:26:09Z",
+      "commit": "807cc5f9c6498b91d58ef5e627edb5dd2751d1f7",
+      "versionDate": "2026-12-11T15:56:24Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/mednafen-807cc5f9c6498b91d58ef5e627edb5dd2751d1f7-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 2629997,
+      "sha256": "503854845b7b607fc58b864434c67f4e2647f0c9ce9ebe13485e14fb405a4561",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-mednafen/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "melonds",
+      "rosterName": "melonDS",
+      "packageName": "melonDS",
+      "systems": [
+        {
+          "id": "NDS",
+          "name": "Nintendo DS"
+        },
+        {
+          "id": "DSI",
+          "name": "Nintendo DSi"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-melonds",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:31:33Z",
+      "commit": "33e57a4de385d51ccf423e99fa0a317c75859ade",
+      "versionDate": "2026-12-11T16:13:31Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/melonds-33e57a4de385d51ccf423e99fa0a317c75859ade-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1779851,
+      "sha256": "d5fe719851284ee7cc6a85feaee849db347a6369283ec1c77704e021107e69ba",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-melonds/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "gambatte",
+      "rosterName": "Gambatte",
+      "packageName": "Gambatte",
+      "systems": [
+        {
+          "id": "GB",
+          "name": "Game Boy"
+        },
+        {
+          "id": "GBC",
+          "name": "Game Boy Color"
+        },
+        {
+          "id": "SGB",
+          "name": "Super Game Boy"
+        },
+        {
+          "id": "GBL",
+          "name": "Game Boy Link"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-gambatte",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T00:03:22Z",
+      "commit": "b6bec8dc5e73bbd790a3d3c4b038eb60cb520d8b",
+      "versionDate": "2026-12-11T15:04:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/gambatte-b6bec8dc5e73bbd790a3d3c4b038eb60cb520d8b-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1149160,
+      "sha256": "5d61cd2682771436334e157f025926eff9888c33a386eeee368098afc5f96b25",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-gambatte/releases/tag/nightly-2026-12-12"
+    },
+    {
+      "id": "puae",
+      "rosterName": "PUAE",
+      "packageName": "PUAE",
+      "systems": [
+        {
+          "id": "AMIGA",
+          "name": "Commodore Amiga"
+        },
+        {
+          "id": "CD32",
+          "name": "Amiga CD32"
+        },
+        {
+          "id": "CDTV",
+          "name": "Commodore CDTV"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-puae",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:44:30Z",
+      "commit": "9ff7cb2f11423066f48abfb2595c6e51be0fd6e9",
+      "versionDate": "2026-12-11T16:07:15Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/puae-9ff7cb2f11423066f48abfb2595c6e51be0fd6e9-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 6494070,
+      "sha256": "ad910f1953c06af06bb747751657da7f965c5e6dd37972b17f4498f94e15fa71",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-puae/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "vice",
+      "rosterName": "VICE",
+      "packageName": "VICE",
+      "systems": [
+        {
+          "id": "C64",
+          "name": "Commodore 64"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-vice",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T00:08:34Z",
+      "commit": "9879d5e486377290849725f7636a4730a6370e9a",
+      "versionDate": "2026-12-11T16:33:06Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/vice-9879d5e486377290849725f7636a4730a6370e9a-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1920187,
+      "sha256": "50bc305e1cdeb8faa448faeeb013e4af2482ff233cdbee951fe8190221cef8be",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-vice/releases/tag/nightly-2026-12-12"
+    },
+    {
+      "id": "virtualjaguar",
+      "rosterName": "Virtual Jaguar",
+      "packageName": "Virtual Jaguar",
+      "systems": [
+        {
+          "id": "JAG",
+          "name": "Atari Jaguar"
+        },
+        {
+          "id": "JAGCD",
+          "name": "Atari Jaguar CD"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-virtualjaguar",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T23:24:20Z",
+      "commit": "cbb77329751297b347766afa190ade6cea6b55b4",
+      "versionDate": "2026-12-11T16:49:16Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/virtualjaguar-cbb77329751297b347766afa190ade6cea6b55b4-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1138085,
+      "sha256": "4b49b2901443464c136a220d9a958ad3ac4ec7c982c6769a2a23a37bfc2143c2",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-virtualjaguar/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "tic80",
+      "rosterName": "TIC-80",
+      "packageName": "TIC-80",
+      "systems": [
+        {
+          "id": "TIC80",
+          "name": "TIC-80"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-tic80",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T23:34:06Z",
+      "commit": "756aa9156afd287d6fd9d79d3f3faf0dffd08b4e",
+      "versionDate": "2026-12-11T16:17:08Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/tic80-756aa9156afd287d6fd9d79d3f3faf0dffd08b4e-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 4564079,
+      "sha256": "7dadc7099dde28417f7901ce1282fe2a2fa6a8df82b27bb3feed02de67faccdd",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-tic80/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "uzem",
+      "rosterName": "Uzem",
+      "packageName": "Uzem",
+      "systems": [
+        {
+          "id": "UZE",
+          "name": "Uzebox"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-uzem",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T23:48:14Z",
+      "commit": "4843c087ba178d113f72dfad5abf295b8a2612cf",
+      "versionDate": "2026-12-11T16:18:20Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/uzem-4843c087ba178d113f72dfad5abf295b8a2612cf-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 411332,
+      "sha256": "3ad4a1687cbc5798b24603f132c96de61616bf2b6cf434a56ec482e4cce27fe1",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-uzem/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "godot47",
+      "rosterName": "Godot 4.7",
+      "packageName": "Godot 4.7",
+      "systems": [
+        {
+          "id": "Godot",
+          "name": "Godot 4"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-godot47",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T16:30:46Z",
+      "commit": "25dd29ef0cb452ddca10131232b960008486dfe3",
+      "versionDate": "2026-11-28T05:56:10Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/godot47-25dd29ef0cb452ddca10131232b960008486dfe3-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 60263956,
+      "sha256": "d1b743698c3aca500d662a9a1d89341be30457e831747e50ae5a711b834a6401",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-godot47/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "godot46",
+      "rosterName": "Godot 4.6",
+      "packageName": "Godot 4.6",
+      "systems": [
+        {
+          "id": "Godot",
+          "name": "Godot 4"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-godot46",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T16:54:21Z",
+      "commit": "12f4519df432c332a7a5874708a1465e2dfcd511",
+      "versionDate": "2026-11-28T05:56:10Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/godot46-12f4519df432c332a7a5874708a1465e2dfcd511-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 58396275,
+      "sha256": "8d3109a115135383ce4545772f673885abfb4ed4ef6356d37399730c8a50258c",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-godot46/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "godot45",
+      "rosterName": "Godot 4.5",
+      "packageName": "Godot 4.5",
+      "systems": [
+        {
+          "id": "Godot",
+          "name": "Godot 4"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-godot45",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T17:01:02Z",
+      "commit": "d1656d437d707810bac206367e59add45ff7e2be",
+      "versionDate": "2026-11-28T05:56:10Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/godot45-d1656d437d707810bac206367e59add45ff7e2be-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 57554115,
+      "sha256": "7ce3da4d4e0ebc8534d5df53c78850955d64c8fce0c20a2f42d994826f6f2cb4",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-godot45/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "godot44",
+      "rosterName": "Godot 4.4",
+      "packageName": "Godot 4.4",
+      "systems": [
+        {
+          "id": "Godot",
+          "name": "Godot 4"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-godot44",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T16:34:32Z",
+      "commit": "5a98afd29b985363af79ca6203f28180ec52519b",
+      "versionDate": "2026-11-28T05:56:10Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/godot44-5a98afd29b985363af79ca6203f28180ec52519b-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 57422125,
+      "sha256": "3a48b24f9e39c1832a7f8958feb46ade4897e3a7fb66838119b753f8ced39684",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-godot44/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "openbor",
+      "rosterName": "OpenBOR",
+      "packageName": "OpenBOR",
+      "systems": [
+        {
+          "id": "OpenBOR",
+          "name": "OpenBOR"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-openbor",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T13:13:59Z",
+      "commit": "aaf934a5a9fafedc82e235e8d6569238718a9ae0",
+      "versionDate": "2026-11-28T05:56:10Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/openbor-aaf934a5a9fafedc82e235e8d6569238718a9ae0-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1522970,
+      "sha256": "35238f7cf6bc564b774f5a72dda3c889528c2f1c57f2fe202c85671d953888eb",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-openbor/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "sdlpop",
+      "rosterName": "SDLPoP",
+      "packageName": "SDLPoP",
+      "systems": [
+        {
+          "id": "PrinceOfPersia",
+          "name": "Prince of Persia"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-sdlpop",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:38:48Z",
+      "commit": "d0a67129bca0a256877a350b73a5b8257694ccef",
+      "versionDate": "2026-12-11T16:13:32Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/sdlpop-d0a67129bca0a256877a350b73a5b8257694ccef-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 940009,
+      "sha256": "cb67d1d711b9400c5808b18818997c5bd919a1a8b45497992d57d947ad18c4d4",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-sdlpop/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "sdlpop2",
+      "rosterName": "SDLPoP2",
+      "packageName": "SDLPoP2",
+      "systems": [
+        {
+          "id": "PrinceOfPersia2",
+          "name": "Prince of Persia 2"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-sdlpop2",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:29:44Z",
+      "commit": "81b38ea890eefb4d0863736ea77da8786d5b8e4f",
+      "versionDate": "2026-12-11T16:13:32Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/sdlpop2-81b38ea890eefb4d0863736ea77da8786d5b8e4f-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 988055,
+      "sha256": "ffe269c072978852939fede0ec1643bee2908659c63a7f4dff7cace5e46ab114",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-sdlpop2/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "opensamurai",
+      "rosterName": "OpenSamurai",
+      "packageName": "OpenSamurai",
+      "systems": [
+        {
+          "id": "SwordOfTheSamurai",
+          "name": "Sword of the Samurai"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-opensamurai",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:26:14Z",
+      "commit": "d92e0b0a86cd34bf353f7b0c848b22827fbc2782",
+      "versionDate": "2026-12-11T16:56:26Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/opensamurai-d92e0b0a86cd34bf353f7b0c848b22827fbc2782-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1858090,
+      "sha256": "42f908c9e040bfb521aee702be8efcf4dcffc6fc271c4a24fa670645e22a03e9",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-opensamurai/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "syndicatfx",
+      "rosterName": "SyndicatFX",
+      "packageName": "SyndicatFX",
+      "systems": [
+        {
+          "id": "Syndicate",
+          "name": "Syndicate"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-syndicatfx",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:34:25Z",
+      "commit": "102e872ea7d5d00386c5ee1e081eccdb3a4b544c",
+      "versionDate": "2026-12-11T16:56:18Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/syndicatfx-102e872ea7d5d00386c5ee1e081eccdb3a4b544c-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 2048394,
+      "sha256": "06320cfcbe0b4c588a923eba896dcf473bff7d674a52306ac64c893eb186b6b7",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-syndicatfx/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "rawgl",
+      "rosterName": "rawgl",
+      "packageName": "rawgl",
+      "systems": [
+        {
+          "id": "AnotherWorld",
+          "name": "Another World"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-rawgl",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:01:50Z",
+      "commit": "342f34a6919971607364a1aab471c56cb029f19d",
+      "versionDate": "2026-12-11T16:46:10Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/rawgl-342f34a6919971607364a1aab471c56cb029f19d-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1143604,
+      "sha256": "1c48567e27e7f02a762e1cec3cfe1a94d89df2c8cfb80ef63f506bc2699606b6",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-rawgl/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "rsdkv3",
+      "rosterName": "RSDKv3",
+      "packageName": "rsdkv3",
+      "systems": [
+        {
+          "id": "SonicCD",
+          "name": "Sonic CD"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-rsdkv3",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:09:16Z",
+      "commit": "9b2d409b6331c1ff4b943b8816c5cdbaef86bc7c",
+      "versionDate": "2026-12-11T16:39:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/rsdkv3-9b2d409b6331c1ff4b943b8816c5cdbaef86bc7c-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 897841,
+      "sha256": "599ec01393ab1e0e595769c991aaa4643aaef1589ab83566e5ec87a52b41d3bd",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-rsdkv3/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "rsdkv4",
+      "rosterName": "RSDKv4",
+      "packageName": "rsdkv4",
+      "systems": [
+        {
+          "id": "Sonic1",
+          "name": "Sonic the Hedgehog (2013)"
+        },
+        {
+          "id": "Sonic2",
+          "name": "Sonic the Hedgehog 2 (2013)"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-rsdkv4",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:31:23Z",
+      "commit": "f7cee586a334f60a5d8a5c75c93b62ef23954c2b",
+      "versionDate": "2026-12-11T16:39:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/rsdkv4-f7cee586a334f60a5d8a5c75c93b62ef23954c2b-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 5818547,
+      "sha256": "76fba6a363afcfb0d6ed17d04d7c0ff37f902c17616a564819a188560fa233e9",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-rsdkv4/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "rsdkv5",
+      "rosterName": "RSDKv5",
+      "packageName": "rsdkv5",
+      "systems": [
+        {
+          "id": "SonicMania",
+          "name": "Sonic Mania"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-rsdkv5",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:14:27Z",
+      "commit": "540434fce2a4dc18bc6b8fbe44f9721eae85596f",
+      "versionDate": "2026-12-11T16:39:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/rsdkv5-540434fce2a4dc18bc6b8fbe44f9721eae85596f-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 3070174,
+      "sha256": "28f5441d2a561c2b075862fac436977273879a4240f22823fb1dfd7baa7562b0",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-rsdkv5/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "rsdkv5u",
+      "rosterName": "RSDKv5U",
+      "packageName": "rsdkv5u",
+      "systems": [
+        {
+          "id": "SonicOrigins",
+          "name": "Sonic Origins (Sonic 1, Sonic 2, Sonic CD)"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-rsdkv5u",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:08:41Z",
+      "commit": "a25747c77df5095fb50171093d9520664634149a",
+      "versionDate": "2026-12-11T16:39:43Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/rsdkv5u-a25747c77df5095fb50171093d9520664634149a-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1142761,
+      "sha256": "1dc5f86a51cd8bcf08b927f7fdbef82162dfa2bdf094085bc0c0020f26cc743a",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-rsdkv5u/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "dsda",
+      "rosterName": "DSDA-Doom",
+      "packageName": "DSDA-Doom",
+      "systems": [
+        {
+          "id": "Doom",
+          "name": "Doom"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-dsda",
+      "nightly": "nightly-2026-11-07",
+      "released": "2026-11-07T11:49:51Z",
+      "commit": "d2360d2e6dee1f6234b1cbff121624a032026de2",
+      "versionDate": "2026-11-07T10:24:25Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.2.0Cores/dsda-d2360d2e6dee1f6234b1cbff121624a032026de2-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 4544300,
+      "sha256": "090270959425fcc3f83b92a72d77ef3224bfedded2038ddcf20f1d9f3dff5ea5",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-dsda/releases/tag/nightly-2026-11-07"
+    },
+    {
+      "id": "uzdoom",
+      "rosterName": "UZDoom",
+      "packageName": "UZDoom",
+      "systems": [
+        {
+          "id": "UZDOOM",
+          "name": "UZDoom (Doom-engine games)"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-uzdoom",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T00:29:28Z",
+      "commit": "0a916a0a94408b38f7a1937d051e34ca4c985b7f",
+      "versionDate": "2026-12-11T18:04:37Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/uzdoom-0a916a0a94408b38f7a1937d051e34ca4c985b7f-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 54790261,
+      "sha256": "9fc92fd48c3fd18ad4908332e791faf42eb997147dd11ba7a11be26b02b3e392",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-uzdoom/releases/tag/nightly-2026-12-12"
+    },
+    {
+      "id": "open4dboxing",
+      "rosterName": "Open4DBoxing",
+      "packageName": "Open4DBoxing",
+      "systems": [
+        {
+          "id": "4DSportsBoxing",
+          "name": "4D Sports Boxing"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-open4dboxing",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:47:51Z",
+      "commit": "1d99593e73c2de6205e42e820cce27602c31bfa2",
+      "versionDate": "2026-12-11T18:30:18Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/open4dboxing-1d99593e73c2de6205e42e820cce27602c31bfa2-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 5076521,
+      "sha256": "8c4d6af9b2211036b059883bec37a54decce75044f1f7239e0026251cf869eb7",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-open4dboxing/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "ikemen",
+      "rosterName": "Ikemen GO",
+      "packageName": "Ikemen GO",
+      "systems": [
+        {
+          "id": "IkemenGO",
+          "name": "Ikemen GO"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-ikemen",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T16:29:35Z",
+      "commit": "d05b7bce0674e5189411b4e19f89645e4f6f03c8",
+      "versionDate": "2026-11-28T05:56:34Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/ikemen-d05b7bce0674e5189411b4e19f89645e4f6f03c8-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 37836675,
+      "sha256": "6cf5ebddc6e5e75bfdb53a0fe119faa0693fa05fa79f996fa40db084eba671a1",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-ikemen/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "scummvm",
+      "rosterName": "ScummVM",
+      "packageName": "ScummVM",
+      "systems": [
+        {
+          "id": "ScummVM",
+          "name": "ScummVM"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-scummvm",
+      "nightly": "nightly-2026-12-10",
+      "released": "2026-12-10T20:52:49Z",
+      "commit": "e07584d09b067827e6077a84dd35521a2bf2f97d",
+      "versionDate": "2026-12-10T14:06:18Z",
+      "arch": "x86_64",
+      "stored": "release-asset",
+      "file": null,
+      "assetUrl": "https://github.com/CloakTheLurker/chimera-csx-cores/releases/download/1.8.2Cores-oversize/scummvm-e07584d09b067827e6077a84dd35521a2bf2f97d-x86_64.chimeraCore",
+      "size": 126728855,
+      "sha256": "9773f129e25d29acbbdd1b947ebcfe932b574679e160f06e42b26d77e4e67ce0",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-scummvm/releases/tag/nightly-2026-12-10"
+    },
+    {
+      "id": "supermodel",
+      "rosterName": "Supermodel",
+      "packageName": "Supermodel",
+      "systems": [
+        {
+          "id": "Model3",
+          "name": "Sega Model 3"
+        },
+        {
+          "id": "Model2",
+          "name": "Sega Model 2"
+        },
+        {
+          "id": "Model1",
+          "name": "Sega Model 1"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-supermodel",
+      "nightly": "nightly-2026-11-28",
+      "released": "2026-11-28T16:07:29Z",
+      "commit": "9bc9dac9a8469c8ab6a4ba079357a98a0e282433",
+      "versionDate": "2026-11-28T05:56:34Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/supermodel-9bc9dac9a8469c8ab6a4ba079357a98a0e282433-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 30758291,
+      "sha256": "7d664777e72104dae27e833a781c765fdc5b2434b36e6ada036ab06af99f7eb9",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-supermodel/releases/tag/nightly-2026-11-28"
+    },
+    {
+      "id": "odin",
+      "rosterName": "Odin",
+      "packageName": "Odin",
+      "systems": [
+        {
+          "id": "HIKARU",
+          "name": "Sega Hikaru"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-odin",
+      "nightly": "nightly-2026-12-08",
+      "released": "2026-12-08T16:17:40Z",
+      "commit": "8b226652f49da93b8d497a82e7cfff19972b6cb9",
+      "versionDate": "2026-12-08T10:17:46Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/odin-8b226652f49da93b8d497a82e7cfff19972b6cb9-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1535544,
+      "sha256": "766b284406b2dc3bf92a4087958d3e2705a00e12917282cfa420ad1ddd06ddb5",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-odin/releases/tag/nightly-2026-12-08"
+    },
+    {
+      "id": "gearboy",
+      "rosterName": "Gearboy",
+      "packageName": "Gearboy",
+      "systems": [
+        {
+          "id": "GB",
+          "name": "Game Boy"
+        },
+        {
+          "id": "GBC",
+          "name": "Game Boy Color"
+        },
+        {
+          "id": "SGB",
+          "name": "Super Game Boy"
+        },
+        {
+          "id": "GBL",
+          "name": "Game Boy Link"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-gearboy",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T23:52:42Z",
+      "commit": "d21ca9e9b2e4123e3404a3693356c9b631216c71",
+      "versionDate": "2026-12-11T14:11:14Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/gearboy-d21ca9e9b2e4123e3404a3693356c9b631216c71-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1113186,
+      "sha256": "294bbc709840abb1efed8d40b418f8d316c0dfda57887cdb3f18368dbe599c41",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-gearboy/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "mgba",
+      "rosterName": "mGBA",
+      "packageName": "mGBA",
+      "systems": [
+        {
+          "id": "GBA",
+          "name": "Game Boy Advance"
+        },
+        {
+          "id": "GB",
+          "name": "Game Boy"
+        },
+        {
+          "id": "GBC",
+          "name": "Game Boy Color"
+        },
+        {
+          "id": "SGB",
+          "name": "Super Game Boy"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-mgba",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T23:45:18Z",
+      "commit": "d3fd148f8b20e3dd78a2f67a2684e74d3b76bcc0",
+      "versionDate": "2026-12-11T14:41:52Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/mgba-d3fd148f8b20e3dd78a2f67a2684e74d3b76bcc0-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 558484,
+      "sha256": "a60d8511d5bb0af849aada4e7e95a5294b9c2c775cffcf17f43bc258ac4b36fe",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-mgba/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "gearsystem",
+      "rosterName": "Gearsystem",
+      "packageName": "Gearsystem",
+      "systems": [
+        {
+          "id": "SMS",
+          "name": "Master System"
+        },
+        {
+          "id": "GG",
+          "name": "Game Gear"
+        },
+        {
+          "id": "SG",
+          "name": "SG-1000"
+        },
+        {
+          "id": "GGL",
+          "name": "Game Gear Link"
+        },
+        {
+          "id": "M3L",
+          "name": "Mark III Link"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-gearsystem",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:41:57Z",
+      "commit": "f0f03cc520e0e3cdf0cbb9136c1e50d561b29791",
+      "versionDate": "2026-12-11T14:21:52Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/gearsystem-f0f03cc520e0e3cdf0cbb9136c1e50d561b29791-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 883755,
+      "sha256": "561227a7413171685df4c28cac8cc867456724e9e1731106c8275b6c7d1aeb8a",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-gearsystem/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "gearcoleco",
+      "rosterName": "Gearcoleco",
+      "packageName": "Gearcoleco",
+      "systems": [
+        {
+          "id": "CV",
+          "name": "ColecoVision"
+        },
+        {
+          "id": "ADAM",
+          "name": "Coleco ADAM"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-gearcoleco",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:13:00Z",
+      "commit": "f37b7928b7a722f953e9deba75e886f9dd5fcec5",
+      "versionDate": "2026-12-11T14:25:08Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/gearcoleco-f37b7928b7a722f953e9deba75e886f9dd5fcec5-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 842554,
+      "sha256": "25a59a21c8c943777ff020dcf313a6ffb89f1265962df60ae47fefaa71f650b9",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-gearcoleco/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "geargrafx",
+      "rosterName": "Geargrafx",
+      "packageName": "Geargrafx",
+      "systems": [
+        {
+          "id": "PCE",
+          "name": "PC Engine / TurboGrafx-16"
+        },
+        {
+          "id": "SGX",
+          "name": "SuperGrafx"
+        },
+        {
+          "id": "PCECD",
+          "name": "PC Engine CD"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-geargrafx",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:09:29Z",
+      "commit": "8617edec8674d612a864e37a4853141a556d27a1",
+      "versionDate": "2026-12-11T14:58:42Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/geargrafx-8617edec8674d612a864e37a4853141a556d27a1-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1847481,
+      "sha256": "a344f1a61d27f18aa86c1dd7a08249c4c15d8484ff33692bbd05c846b35337a1",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-geargrafx/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "gearlynx",
+      "rosterName": "Gearlynx",
+      "packageName": "Gearlynx",
+      "systems": [
+        {
+          "id": "LYNX",
+          "name": "Atari Lynx"
+        },
+        {
+          "id": "LYNXLINK",
+          "name": "Atari Lynx Link"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-gearlynx",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T00:00:36Z",
+      "commit": "8fbc73f0d5982c08c0c40fa23ace161e4b157fbc",
+      "versionDate": "2026-12-11T14:58:42Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/gearlynx-8fbc73f0d5982c08c0c40fa23ace161e4b157fbc-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1109808,
+      "sha256": "0d55d40e061e9d2c30c1bb3bf3386e0ba08498ca2bf881009055023418f9b440",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-gearlynx/releases/tag/nightly-2026-12-12"
+    },
+    {
+      "id": "pokket",
+      "rosterName": "Pokket",
+      "packageName": "Pokket",
+      "systems": [
+        {
+          "id": "POCKETSTATION",
+          "name": "Sony PocketStation"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-pokket",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:57:36Z",
+      "commit": "d8a75d1afe0d829c81134735484f0d31f79f8e3b",
+      "versionDate": "2026-12-11T14:19:39Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/pokket-d8a75d1afe0d829c81134735484f0d31f79f8e3b-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 124139,
+      "sha256": "42e7d6d49d26e7fff8e61b6deb3a21b27eda851191a772851a6c42f28acab69c",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-pokket/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "geartowns",
+      "rosterName": "Geartowns",
+      "packageName": "Geartowns",
+      "systems": [
+        {
+          "id": "FMTowns",
+          "name": "FM Towns"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-geartowns",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:12:21Z",
+      "commit": "8b5bb7316c5d6f996edc5363ec3351d300f272c0",
+      "versionDate": "2026-12-11T14:58:42Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/geartowns-8b5bb7316c5d6f996edc5363ec3351d300f272c0-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1802838,
+      "sha256": "8403dfd4c9d1b98f83041c70a550824d3fbb917224e4980707a7c265c75919ab",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-geartowns/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "bluemsx",
+      "rosterName": "blueMSX",
+      "packageName": "blueMSX",
+      "systems": [
+        {
+          "id": "MSX",
+          "name": "MSX"
+        },
+        {
+          "id": "MSX2",
+          "name": "MSX2"
+        },
+        {
+          "id": "MSX2P",
+          "name": "MSX2+"
+        },
+        {
+          "id": "MSXTR",
+          "name": "MSX turbo R"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-bluemsx",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:02:44Z",
+      "commit": "fd3d17b7f9d3511b1959b4ca891f09ace35d04bf",
+      "versionDate": "2026-12-11T14:41:52Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/bluemsx-fd3d17b7f9d3511b1959b4ca891f09ace35d04bf-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 1358515,
+      "sha256": "02d873cdb1b6e34c6dc55a96841661e91bf6ebd2132c453720f00a822f092eb5",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-bluemsx/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "sonic3air",
+      "rosterName": "Sonic 3 A.I.R.",
+      "packageName": "sonic3air",
+      "systems": [
+        {
+          "id": "S3AIR",
+          "name": "Sonic 3 A.I.R."
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-sonic3air",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T22:04:41Z",
+      "commit": "564eacb8b9984caea9a86b7d505087a8878d1fe8",
+      "versionDate": "2026-12-11T17:27:33Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/sonic3air-564eacb8b9984caea9a86b7d505087a8878d1fe8-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 8290460,
+      "sha256": "1938a169ecd28a91bf8034afb925ae28ac07174eca69e7c4b2213d765680852a",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-sonic3air/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "fheroes2",
+      "rosterName": "fheroes2",
+      "packageName": "fheroes2",
+      "systems": [
+        {
+          "id": "HoMM2",
+          "name": "Heroes of Might and Magic II"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-fheroes2",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:42:06Z",
+      "commit": "18e987902bbf5edd5b58f421e0fd26f727bcd76c",
+      "versionDate": "2026-12-11T17:49:00Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/fheroes2-18e987902bbf5edd5b58f421e0fd26f727bcd76c-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 5626884,
+      "sha256": "63bb0a9b93d720d2e72f51e797d5e1dfb76f6a45a6a8265e4811181a8fe049da",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-fheroes2/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "thextech",
+      "rosterName": "TheXTech",
+      "packageName": "thextech",
+      "systems": [
+        {
+          "id": "SMBX",
+          "name": "Super Mario Bros. X"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-thextech",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:33:00Z",
+      "commit": "7091d8b827310d169a52eb912db7c535ecbf985e",
+      "versionDate": "2026-12-11T18:05:24Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/thextech-7091d8b827310d169a52eb912db7c535ecbf985e-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 4455664,
+      "sha256": "a76afd03be0b9a23c5fc6956a545922125329a284a8c218dd92908d095b7e0d8",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-thextech/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "opengmk",
+      "rosterName": "OpenGMK",
+      "packageName": "OpenGMK",
+      "systems": [
+        {
+          "id": "GameMaker8",
+          "name": "GameMaker 8"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-opengmk",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T20:49:09Z",
+      "commit": "5dd02e9641eb00bd8d0b5c006ad5e558625c33ac",
+      "versionDate": "2026-12-11T18:54:37Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/opengmk-5dd02e9641eb00bd8d0b5c006ad5e558625c33ac-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 26355519,
+      "sha256": "2161cc73352ed428021392771a2e066f76d6c312f1f05693ba017e8244f733f2",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-opengmk/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "xavixemu",
+      "rosterName": "XaviXEmu",
+      "packageName": "XaviXEmu",
+      "systems": [
+        {
+          "id": "XAVIX",
+          "name": "XaviX"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-xavixemu",
+      "nightly": "nightly-2026-12-11",
+      "released": "2026-12-11T21:01:48Z",
+      "commit": "b56740afe8e8d8f273df767f4023b30a29327f6d",
+      "versionDate": "2026-12-11T17:35:12Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/xavixemu-b56740afe8e8d8f273df767f4023b30a29327f6d-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 165958,
+      "sha256": "20f172320dd1ab15d46dad559f36802d089b246db250405a9c178dc6c1348b5f",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-xavixemu/releases/tag/nightly-2026-12-11"
+    },
+    {
+      "id": "opensurge",
+      "rosterName": "OpenSurge",
+      "packageName": "opensurge",
+      "systems": [
+        {
+          "id": "OpenSurge",
+          "name": "Open Surge Engine"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-opensurge",
+      "nightly": "nightly-2026-12-01",
+      "released": "2026-12-01T22:34:54Z",
+      "commit": "eafb380691aea98b6dd2a471cbfa7a9d274c33ca",
+      "versionDate": "2026-12-01T02:26:56Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/opensurge-eafb380691aea98b6dd2a471cbfa7a9d274c33ca-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 42231072,
+      "sha256": "95fda03c9ee36276b65bf5677f54556d4def2ec13e8aa13aa296ee49be9ff2c8",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-opensurge/releases/tag/nightly-2026-12-01"
+    },
+    {
+      "id": "codenameengine",
+      "rosterName": "Codename Engine",
+      "packageName": "Codename Engine",
+      "systems": [
+        {
+          "id": "CodenameEngine",
+          "name": "Codename Engine (Friday Night Funkin')"
+        }
+      ],
+      "repository": "https://github.com/ToolAssisted-run/chimera-core-codenameengine",
+      "nightly": "nightly-2026-12-12",
+      "released": "2026-12-12T01:02:29Z",
+      "commit": "e9017fc262bd64e65793798d4bb99b887feea0ca",
+      "versionDate": "2026-12-11T19:58:18Z",
+      "arch": "x86_64",
+      "stored": "repository",
+      "file": "1.8.2Cores/codenameengine-e9017fc262bd64e65793798d4bb99b887feea0ca-x86_64.chimeraCore",
+      "assetUrl": null,
+      "size": 69203767,
+      "sha256": "76166580229206b9e68c03ae0afd6dae5c80c179d4cc35701dd213f25dd5e626",
+      "releaseUrl": "https://github.com/ToolAssisted-run/chimera-core-codenameengine/releases/tag/nightly-2026-12-12"
+    }
+  ]
+}

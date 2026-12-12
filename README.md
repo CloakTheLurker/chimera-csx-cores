@@ -24,6 +24,11 @@ The core packages for Chimera CSX, one folder per release:
   on 2026-12-06: 77 packages, the two changed files in `1.7.1Cores` and the
   rest read from the earlier folders. It is for release 1.7.1, the first that
   reads ares' new Mega CD BIOS entry.
+* `1.8.2Cores` - each of the 82 roster cores at its latest nightly on
+  2026-12-12: 82 packages, the 78 files this set adds or refreshes in
+  `1.8.2Cores`, ruffle and DSDA-Doom read from `1.2.0Cores`, and Cemu and
+  ScummVM in the 1.8.2Cores-oversize release. It is for release 1.8.2, whose
+  roster names qemu, uzdoom, odin, mgba and codenameengine.
 
 Every folder here holds the `.chimeraCore` files the cores' own repositories
 published, unmodified. Nothing here is rebuilt, renamed or repacked, so a
@@ -37,8 +42,9 @@ where that folder is and lists what it found.
 
 Use `1.0.0Cores` with Chimera CSX 1.0.0 and 1.1.0, `1.2.0Cores` with 1.2.0
 and 1.3.x, `1.4.0Cores` with 1.4.0, `1.4.1Cores` with 1.4.1 to 1.4.3,
-`1.5.0Cores` with 1.5.0 to 1.5.2, `1.5.3Cores` with 1.5.3 to 1.7.0, and
-`1.5.3Cores` together with `1.7.1Cores` with 1.7.1 and later. 1.5.0
+`1.5.0Cores` with 1.5.0 to 1.5.2, `1.5.3Cores` with 1.5.3 to 1.7.0,
+`1.5.3Cores` together with `1.7.1Cores` with 1.7.1, and `1.8.2Cores` with
+1.8.2 and later. 1.5.0
 is the first release whose roster names fheroes2 and TheXTech, and 1.5.3 the
 first whose roster names OpenGMK, XaviXEmu and OpenSurge and Supermodel's
 Model 2 and Model 1; 1.4.3 opens the three new packages as it opens any other.
@@ -387,6 +393,110 @@ files it replaces are in `1.7.1Cores/`. Copy the 75 files the index names into
 | [ares](https://github.com/ToolAssisted-run/chimera-core-ares) | N64, N64DD, NES, GEN, SMS, GG, SG, A26, MYV, GB, GBC, WS, WSC, ZXS, GBA, CV, MSX, PS1, A52, NGP, NGPC, NG, SFC, 32X, MSX2, MCD, PCE, SGX, MCD32X, PCECD | 2026-12-06 | <sub>[ares-c32898e2ffb77db2ef41013eae8f1efc03728a5f-x86_64.chimeraCore](1.7.1Cores/ares-c32898e2ffb77db2ef41013eae8f1efc03728a5f-x86_64.chimeraCore)</sub> |
 | [MAME Home Systems](https://github.com/ToolAssisted-run/chimera-core-mamehome) | A78, INTV, VEC, O2, ChannelF, AmstradCPC, TI83, BBC, SuperACan | 2026-12-06 | <sub>[mamehome-ed391499d44fbed307997c91bdb04e706a087445-x86_64.chimeraCore](1.7.1Cores/mamehome-ed391499d44fbed307997c91bdb04e706a087445-x86_64.chimeraCore)</sub> |
 
+## 1.8.2Cores
+
+82 packages, 1344 MiB together: every core in the roster at the latest nightly
+published on 2026-12-12. Its index is [cores-1.8.2.json](cores-1.8.2.json).
+
+The 78 files in `1.8.2Cores/` are the packages that changed since the 1.7.1
+set, plus qemu, uzdoom, odin, mgba and codenameengine, which join the roster.
+Ruffle and DSDA-Doom did not change and stay in `1.2.0Cores/`, where the 1.2.0
+table links them. Copy every file the index names into `Cores` together.
+
+Cemu and ScummVM are each above GitHub's 100 MB limit for a repository file,
+so they are attached to
+[the 1.8.2Cores-oversize release](https://github.com/CloakTheLurker/chimera-csx-cores/releases/tag/1.8.2Cores-oversize);
+the table's links download them.
+
+QEMU is another PC core, beside PCem and 86Box. UZDoom is a game core for
+GZDoom games. Odin is the Hikaru arcade board. mGBA is another Game Boy
+Advance and Game Boy core, beside Gambatte. The Codename Engine is a game
+core for games made with it. Each package declares what it runs on, and the
+wizard asks for the files a core needs.
+
+| Core | Systems | Nightly | Package |
+|---|---|---|---|
+| [86Box](https://github.com/ToolAssisted-run/chimera-core-86box) | PC | 2026-12-11 | <sub>[86box-d1aaedd33bf81ebc54d6f4ba4e4a94ca19249390-x86_64.chimeraCore](1.8.2Cores/86box-d1aaedd33bf81ebc54d6f4ba4e4a94ca19249390-x86_64.chimeraCore)</sub> |
+| [AppleWin](https://github.com/ToolAssisted-run/chimera-core-applewin) | AppleII | 2026-12-11 | <sub>[applewin-d9a829e9413af9fb43e9826c7a51d32c29145440-x86_64.chimeraCore](1.8.2Cores/applewin-d9a829e9413af9fb43e9826c7a51d32c29145440-x86_64.chimeraCore)</sub> |
+| [ares](https://github.com/ToolAssisted-run/chimera-core-ares) | N64, N64DD, NES, GEN, SMS, GG, SG, A26, MYV, GB, GBC, WS, WSC, ZXS, GBA, CV, MSX, PS1, A52, NGP, NGPC, NG, SFC, 32X, MSX2, MCD, PCE, SGX, MCD32X, PCECD | 2026-12-11 | <sub>[ares-ac9ca3b1c59be9de78fe568e637dceaf9ed7eb39-x86_64.chimeraCore](1.8.2Cores/ares-ac9ca3b1c59be9de78fe568e637dceaf9ed7eb39-x86_64.chimeraCore)</sub> |
+| [Azahar](https://github.com/ToolAssisted-run/chimera-core-azahar) | 3DS | 2026-12-04 | <sub>[azahar-fe0672e9b22c810743d7db14494a6ea1d208f006-x86_64.chimeraCore](1.8.2Cores/azahar-fe0672e9b22c810743d7db14494a6ea1d208f006-x86_64.chimeraCore)</sub> |
+| [blueMSX](https://github.com/ToolAssisted-run/chimera-core-bluemsx) | MSX, MSX2, MSX2P, MSXTR | 2026-12-11 | <sub>[bluemsx-fd3d17b7f9d3511b1959b4ca891f09ace35d04bf-x86_64.chimeraCore](1.8.2Cores/bluemsx-fd3d17b7f9d3511b1959b4ca891f09ace35d04bf-x86_64.chimeraCore)</sub> |
+| [bsnes v115](https://github.com/ToolAssisted-run/chimera-core-bsnes115) | SNES | 2026-12-11 | <sub>[bsnes115-46b6d283480183fee8708556bc2449f0955d0e2f-x86_64.chimeraCore](1.8.2Cores/bsnes115-46b6d283480183fee8708556bc2449f0955d0e2f-x86_64.chimeraCore)</sub> |
+| [Cadmium](https://github.com/ToolAssisted-run/chimera-core-cadmium) | CHIP8 | 2026-12-11 | <sub>[cadmium-c6bc50298a0423bdf02f18c8c4389f5a2e28ce1e-x86_64.chimeraCore](1.8.2Cores/cadmium-c6bc50298a0423bdf02f18c8c4389f5a2e28ce1e-x86_64.chimeraCore)</sub> |
+| [Cemu](https://github.com/ToolAssisted-run/chimera-core-cemu) | WIIU | 2026-12-04 | <sub>[cemu-4fad6aabde5535ef72bbdc1dad971bc1bcdaed9c-x86_64.chimeraCore](https://github.com/CloakTheLurker/chimera-csx-cores/releases/download/1.8.2Cores-oversize/cemu-4fad6aabde5535ef72bbdc1dad971bc1bcdaed9c-x86_64.chimeraCore)</sub> |
+| [Codename Engine](https://github.com/ToolAssisted-run/chimera-core-codenameengine) | CodenameEngine | 2026-12-12 | <sub>[codenameengine-e9017fc262bd64e65793798d4bb99b887feea0ca-x86_64.chimeraCore](1.8.2Cores/codenameengine-e9017fc262bd64e65793798d4bb99b887feea0ca-x86_64.chimeraCore)</sub> |
+| [Dolphin](https://github.com/ToolAssisted-run/chimera-core-dolphin) | GC, Wii, Triforce | 2026-11-30 | <sub>[dolphin-da838f57f874ed115c21fd0636d845d7e7269eef-x86_64.chimeraCore](1.8.2Cores/dolphin-da838f57f874ed115c21fd0636d845d7e7269eef-x86_64.chimeraCore)</sub> |
+| [DOSBox-X](https://github.com/ToolAssisted-run/chimera-core-dosbox-x) | DOS | 2026-12-09 | <sub>[dosbox-x-83f4813a49d164e34660adcad8f18c34787359c5-x86_64.chimeraCore](1.8.2Cores/dosbox-x-83f4813a49d164e34660adcad8f18c34787359c5-x86_64.chimeraCore)</sub> |
+| [DuckStation](https://github.com/ToolAssisted-run/chimera-core-duckstation) | PS1, NAMCOS11, KONAMIGQ | 2026-12-11 | <sub>[duckstation-ab9e9001c0a5a627ee62e82c11d89d8e15c081a1-x86_64.chimeraCore](1.8.2Cores/duckstation-ab9e9001c0a5a627ee62e82c11d89d8e15c081a1-x86_64.chimeraCore)</sub> |
+| [EKA2L1](https://github.com/ToolAssisted-run/chimera-core-eka2l1) | SYMBIAN | 2026-12-11 | <sub>[eka2l1-114fb2f942d812a853d302b9cec7c31981a54962-x86_64.chimeraCore](1.8.2Cores/eka2l1-114fb2f942d812a853d302b9cec7c31981a54962-x86_64.chimeraCore)</sub> |
+| [FBNeo](https://github.com/ToolAssisted-run/chimera-core-fbneo) | CPS1, CPS2, CPS3, NEOGEO, SYS16, NEOCD | 2026-12-11 | <sub>[fbneo-da2250a1a6a9f97c8975f1f4d744df0c79bd7aa0-x86_64.chimeraCore](1.8.2Cores/fbneo-da2250a1a6a9f97c8975f1f4d744df0c79bd7aa0-x86_64.chimeraCore)</sub> |
+| [fheroes2](https://github.com/ToolAssisted-run/chimera-core-fheroes2) | HoMM2 | 2026-12-11 | <sub>[fheroes2-18e987902bbf5edd5b58f421e0fd26f727bcd76c-x86_64.chimeraCore](1.8.2Cores/fheroes2-18e987902bbf5edd5b58f421e0fd26f727bcd76c-x86_64.chimeraCore)</sub> |
+| [Flycast](https://github.com/ToolAssisted-run/chimera-core-flycast) | DC, NAOMI, NAOMI2, AW | 2026-11-28 | <sub>[flycast-4a96b28800d9eca64dbba7a45b34c4b4d999916a-x86_64.chimeraCore](1.8.2Cores/flycast-4a96b28800d9eca64dbba7a45b34c4b4d999916a-x86_64.chimeraCore)</sub> |
+| [FreeJ2ME-Plus](https://github.com/ToolAssisted-run/chimera-core-freej2me) | J2ME | 2026-12-12 | <sub>[freej2me-205c41b1a1562d1053dc56d5cea1a502aa618419-x86_64.chimeraCore](1.8.2Cores/freej2me-205c41b1a1562d1053dc56d5cea1a502aa618419-x86_64.chimeraCore)</sub> |
+| [Fuse](https://github.com/ToolAssisted-run/chimera-core-fuse) | ZXS | 2026-12-11 | <sub>[fuse-28d9f01f63ff3abfe290b42c0b9e46d2b775bc6a-x86_64.chimeraCore](1.8.2Cores/fuse-28d9f01f63ff3abfe290b42c0b9e46d2b775bc6a-x86_64.chimeraCore)</sub> |
+| [Gambatte](https://github.com/ToolAssisted-run/chimera-core-gambatte) | GB, GBC, SGB, GBL | 2026-12-12 | <sub>[gambatte-b6bec8dc5e73bbd790a3d3c4b038eb60cb520d8b-x86_64.chimeraCore](1.8.2Cores/gambatte-b6bec8dc5e73bbd790a3d3c4b038eb60cb520d8b-x86_64.chimeraCore)</sub> |
+| [Gearboy](https://github.com/ToolAssisted-run/chimera-core-gearboy) | GB, GBC, SGB, GBL | 2026-12-11 | <sub>[gearboy-d21ca9e9b2e4123e3404a3693356c9b631216c71-x86_64.chimeraCore](1.8.2Cores/gearboy-d21ca9e9b2e4123e3404a3693356c9b631216c71-x86_64.chimeraCore)</sub> |
+| [Gearcoleco](https://github.com/ToolAssisted-run/chimera-core-gearcoleco) | CV, ADAM | 2026-12-11 | <sub>[gearcoleco-f37b7928b7a722f953e9deba75e886f9dd5fcec5-x86_64.chimeraCore](1.8.2Cores/gearcoleco-f37b7928b7a722f953e9deba75e886f9dd5fcec5-x86_64.chimeraCore)</sub> |
+| [Geargrafx](https://github.com/ToolAssisted-run/chimera-core-geargrafx) | PCE, SGX, PCECD | 2026-12-11 | <sub>[geargrafx-8617edec8674d612a864e37a4853141a556d27a1-x86_64.chimeraCore](1.8.2Cores/geargrafx-8617edec8674d612a864e37a4853141a556d27a1-x86_64.chimeraCore)</sub> |
+| [Gearlynx](https://github.com/ToolAssisted-run/chimera-core-gearlynx) | LYNX, LYNXLINK | 2026-12-12 | <sub>[gearlynx-8fbc73f0d5982c08c0c40fa23ace161e4b157fbc-x86_64.chimeraCore](1.8.2Cores/gearlynx-8fbc73f0d5982c08c0c40fa23ace161e4b157fbc-x86_64.chimeraCore)</sub> |
+| [Gearsystem](https://github.com/ToolAssisted-run/chimera-core-gearsystem) | SMS, GG, SG, GGL, M3L | 2026-12-11 | <sub>[gearsystem-f0f03cc520e0e3cdf0cbb9136c1e50d561b29791-x86_64.chimeraCore](1.8.2Cores/gearsystem-f0f03cc520e0e3cdf0cbb9136c1e50d561b29791-x86_64.chimeraCore)</sub> |
+| [Geartowns](https://github.com/ToolAssisted-run/chimera-core-geartowns) | FMTowns | 2026-12-11 | <sub>[geartowns-8b5bb7316c5d6f996edc5363ec3351d300f272c0-x86_64.chimeraCore](1.8.2Cores/geartowns-8b5bb7316c5d6f996edc5363ec3351d300f272c0-x86_64.chimeraCore)</sub> |
+| [Godot 4.4](https://github.com/ToolAssisted-run/chimera-core-godot44) | Godot | 2026-11-28 | <sub>[godot44-5a98afd29b985363af79ca6203f28180ec52519b-x86_64.chimeraCore](1.8.2Cores/godot44-5a98afd29b985363af79ca6203f28180ec52519b-x86_64.chimeraCore)</sub> |
+| [Godot 4.5](https://github.com/ToolAssisted-run/chimera-core-godot45) | Godot | 2026-11-28 | <sub>[godot45-d1656d437d707810bac206367e59add45ff7e2be-x86_64.chimeraCore](1.8.2Cores/godot45-d1656d437d707810bac206367e59add45ff7e2be-x86_64.chimeraCore)</sub> |
+| [Godot 4.6](https://github.com/ToolAssisted-run/chimera-core-godot46) | Godot | 2026-11-28 | <sub>[godot46-12f4519df432c332a7a5874708a1465e2dfcd511-x86_64.chimeraCore](1.8.2Cores/godot46-12f4519df432c332a7a5874708a1465e2dfcd511-x86_64.chimeraCore)</sub> |
+| [Godot 4.7](https://github.com/ToolAssisted-run/chimera-core-godot47) | Godot | 2026-11-28 | <sub>[godot47-25dd29ef0cb452ddca10131232b960008486dfe3-x86_64.chimeraCore](1.8.2Cores/godot47-25dd29ef0cb452ddca10131232b960008486dfe3-x86_64.chimeraCore)</sub> |
+| [Genesis Plus GX](https://github.com/ToolAssisted-run/chimera-core-gpgx) | GEN, SMS, GG, SG, PICO | 2026-12-11 | <sub>[gpgx-482553bd319093bbbf2ac26e3c74363529e3b6fa-x86_64.chimeraCore](1.8.2Cores/gpgx-482553bd319093bbbf2ac26e3c74363529e3b6fa-x86_64.chimeraCore)</sub> |
+| [Ikemen GO](https://github.com/ToolAssisted-run/chimera-core-ikemen) | IkemenGO | 2026-11-28 | <sub>[ikemen-d05b7bce0674e5189411b4e19f89645e4f6f03c8-x86_64.chimeraCore](1.8.2Cores/ikemen-d05b7bce0674e5189411b4e19f89645e4f6f03c8-x86_64.chimeraCore)</sub> |
+| [MAME](https://github.com/ToolAssisted-run/chimera-core-mame) | ARCADE | 2026-12-11 | <sub>[mame-9528242dd6e40d16fdc1d4d6805782c66d301c13-x86_64.chimeraCore](1.8.2Cores/mame-9528242dd6e40d16fdc1d4d6805782c66d301c13-x86_64.chimeraCore)</sub> |
+| [MAME Home Systems](https://github.com/ToolAssisted-run/chimera-core-mamehome) | A78, INTV, VEC, O2, ChannelF, AmstradCPC, TI83, BBC, SuperACan | 2026-12-12 | <sub>[mamehome-ca39e4eb9c8074c6b5bb48ad542dca4f6a7a341b-x86_64.chimeraCore](1.8.2Cores/mamehome-ca39e4eb9c8074c6b5bb48ad542dca4f6a7a341b-x86_64.chimeraCore)</sub> |
+| [Mednafen](https://github.com/ToolAssisted-run/chimera-core-mednafen) | SAT, VB, PCFX, LYNX, STV | 2026-12-11 | <sub>[mednafen-807cc5f9c6498b91d58ef5e627edb5dd2751d1f7-x86_64.chimeraCore](1.8.2Cores/mednafen-807cc5f9c6498b91d58ef5e627edb5dd2751d1f7-x86_64.chimeraCore)</sub> |
+| [melonDS](https://github.com/ToolAssisted-run/chimera-core-melonds) | NDS, DSI | 2026-12-11 | <sub>[melonds-33e57a4de385d51ccf423e99fa0a317c75859ade-x86_64.chimeraCore](1.8.2Cores/melonds-33e57a4de385d51ccf423e99fa0a317c75859ade-x86_64.chimeraCore)</sub> |
+| [Mesen](https://github.com/ToolAssisted-run/chimera-core-mesen) | NES, SNES, SGB, GB, GBC, GBA, PCE, SGX, PCECD, SMS, GG, SG, CV, WS, WSC, PCV2 | 2026-12-11 | <sub>[mesen-db02af668a57c55990db97edd6469c5fea04bf23-x86_64.chimeraCore](1.8.2Cores/mesen-db02af668a57c55990db97edd6469c5fea04bf23-x86_64.chimeraCore)</sub> |
+| [mGBA](https://github.com/ToolAssisted-run/chimera-core-mgba) | GBA, GB, GBC, SGB | 2026-12-11 | <sub>[mgba-d3fd148f8b20e3dd78a2f67a2684e74d3b76bcc0-x86_64.chimeraCore](1.8.2Cores/mgba-d3fd148f8b20e3dd78a2f67a2684e74d3b76bcc0-x86_64.chimeraCore)</sub> |
+| [Odin](https://github.com/ToolAssisted-run/chimera-core-odin) | HIKARU | 2026-12-08 | <sub>[odin-8b226652f49da93b8d497a82e7cfff19972b6cb9-x86_64.chimeraCore](1.8.2Cores/odin-8b226652f49da93b8d497a82e7cfff19972b6cb9-x86_64.chimeraCore)</sub> |
+| [Open4DBoxing](https://github.com/ToolAssisted-run/chimera-core-open4dboxing) | 4DSportsBoxing | 2026-12-11 | <sub>[open4dboxing-1d99593e73c2de6205e42e820cce27602c31bfa2-x86_64.chimeraCore](1.8.2Cores/open4dboxing-1d99593e73c2de6205e42e820cce27602c31bfa2-x86_64.chimeraCore)</sub> |
+| [OpenBOR](https://github.com/ToolAssisted-run/chimera-core-openbor) | OpenBOR | 2026-11-28 | <sub>[openbor-aaf934a5a9fafedc82e235e8d6569238718a9ae0-x86_64.chimeraCore](1.8.2Cores/openbor-aaf934a5a9fafedc82e235e8d6569238718a9ae0-x86_64.chimeraCore)</sub> |
+| [OpenGMK](https://github.com/ToolAssisted-run/chimera-core-opengmk) | GameMaker8 | 2026-12-11 | <sub>[opengmk-5dd02e9641eb00bd8d0b5c006ad5e558625c33ac-x86_64.chimeraCore](1.8.2Cores/opengmk-5dd02e9641eb00bd8d0b5c006ad5e558625c33ac-x86_64.chimeraCore)</sub> |
+| [OpenSamurai](https://github.com/ToolAssisted-run/chimera-core-opensamurai) | SwordOfTheSamurai | 2026-12-11 | <sub>[opensamurai-d92e0b0a86cd34bf353f7b0c848b22827fbc2782-x86_64.chimeraCore](1.8.2Cores/opensamurai-d92e0b0a86cd34bf353f7b0c848b22827fbc2782-x86_64.chimeraCore)</sub> |
+| [OpenSurge](https://github.com/ToolAssisted-run/chimera-core-opensurge) | OpenSurge | 2026-12-01 | <sub>[opensurge-eafb380691aea98b6dd2a471cbfa7a9d274c33ca-x86_64.chimeraCore](1.8.2Cores/opensurge-eafb380691aea98b6dd2a471cbfa7a9d274c33ca-x86_64.chimeraCore)</sub> |
+| [Opera](https://github.com/ToolAssisted-run/chimera-core-opera) | 3DO | 2026-11-28 | <sub>[opera-d466371d294580c6e956cd29f37ea00e8daf1f12-x86_64.chimeraCore](1.8.2Cores/opera-d466371d294580c6e956cd29f37ea00e8daf1f12-x86_64.chimeraCore)</sub> |
+| [PCem](https://github.com/ToolAssisted-run/chimera-core-pcem) | PC | 2026-12-11 | <sub>[pcem-4b7e34b1699db00ceac17fc21a55893ca4dc8ba2-x86_64.chimeraCore](1.8.2Cores/pcem-4b7e34b1699db00ceac17fc21a55893ca4dc8ba2-x86_64.chimeraCore)</sub> |
+| [PCSX2](https://github.com/ToolAssisted-run/chimera-core-pcsx2) | PS2, NAMCO246, NAMCO256, NAMCOSUPER256 | 2026-12-09 | <sub>[pcsx2-eaa200b389fbc0438c42db3de90a30e8a4c0f84d-x86_64.chimeraCore](1.8.2Cores/pcsx2-eaa200b389fbc0438c42db3de90a30e8a4c0f84d-x86_64.chimeraCore)</sub> |
+| [Pokket](https://github.com/ToolAssisted-run/chimera-core-pokket) | POCKETSTATION | 2026-12-11 | <sub>[pokket-d8a75d1afe0d829c81134735484f0d31f79f8e3b-x86_64.chimeraCore](1.8.2Cores/pokket-d8a75d1afe0d829c81134735484f0d31f79f8e3b-x86_64.chimeraCore)</sub> |
+| [PPSSPP](https://github.com/ToolAssisted-run/chimera-core-ppsspp) | PSP | 2026-12-11 | <sub>[ppsspp-7fede86cf41c72eed46200195b72abd8e09c0805-x86_64.chimeraCore](1.8.2Cores/ppsspp-7fede86cf41c72eed46200195b72abd8e09c0805-x86_64.chimeraCore)</sub> |
+| [PUAE](https://github.com/ToolAssisted-run/chimera-core-puae) | AMIGA, CD32, CDTV | 2026-12-11 | <sub>[puae-9ff7cb2f11423066f48abfb2595c6e51be0fd6e9-x86_64.chimeraCore](1.8.2Cores/puae-9ff7cb2f11423066f48abfb2595c6e51be0fd6e9-x86_64.chimeraCore)</sub> |
+| [QEMU](https://github.com/ToolAssisted-run/chimera-core-qemu) | PC | 2026-12-11 | <sub>[qemu-5f3f2e55fbb7377ad08ea79ae0a8fdcf3495c72f-x86_64.chimeraCore](1.8.2Cores/qemu-5f3f2e55fbb7377ad08ea79ae0a8fdcf3495c72f-x86_64.chimeraCore)</sub> |
+| [quickerNES](https://github.com/ToolAssisted-run/chimera-core-quickernes) | NES | 2026-12-11 | <sub>[quickernes-c797e738b396b9c3f961ed76345d288dea5261d4-x86_64.chimeraCore](1.8.2Cores/quickernes-c797e738b396b9c3f961ed76345d288dea5261d4-x86_64.chimeraCore)</sub> |
+| [QuickerNesHawk](https://github.com/ToolAssisted-run/chimera-core-neshawk) | NES | 2026-12-11 | <sub>[quickerneshawk-caa08140ebd2d82b57664bb2946fdf9416f7e3a6-x86_64.chimeraCore](1.8.2Cores/quickerneshawk-caa08140ebd2d82b57664bb2946fdf9416f7e3a6-x86_64.chimeraCore)</sub> |
+| [rawgl](https://github.com/ToolAssisted-run/chimera-core-rawgl) | AnotherWorld | 2026-12-11 | <sub>[rawgl-342f34a6919971607364a1aab471c56cb029f19d-x86_64.chimeraCore](1.8.2Cores/rawgl-342f34a6919971607364a1aab471c56cb029f19d-x86_64.chimeraCore)</sub> |
+| [RPCS3](https://github.com/ToolAssisted-run/chimera-core-rpcs3) | PS3 | 2026-11-28 | <sub>[rpcs3-8c3951282a51eaa76487360102a434e2013fdb42-x86_64.chimeraCore](1.8.2Cores/rpcs3-8c3951282a51eaa76487360102a434e2013fdb42-x86_64.chimeraCore)</sub> |
+| [RSDKv3](https://github.com/ToolAssisted-run/chimera-core-rsdkv3) | SonicCD | 2026-12-11 | <sub>[rsdkv3-9b2d409b6331c1ff4b943b8816c5cdbaef86bc7c-x86_64.chimeraCore](1.8.2Cores/rsdkv3-9b2d409b6331c1ff4b943b8816c5cdbaef86bc7c-x86_64.chimeraCore)</sub> |
+| [RSDKv4](https://github.com/ToolAssisted-run/chimera-core-rsdkv4) | Sonic1, Sonic2 | 2026-12-11 | <sub>[rsdkv4-f7cee586a334f60a5d8a5c75c93b62ef23954c2b-x86_64.chimeraCore](1.8.2Cores/rsdkv4-f7cee586a334f60a5d8a5c75c93b62ef23954c2b-x86_64.chimeraCore)</sub> |
+| [RSDKv5](https://github.com/ToolAssisted-run/chimera-core-rsdkv5) | SonicMania | 2026-12-11 | <sub>[rsdkv5-540434fce2a4dc18bc6b8fbe44f9721eae85596f-x86_64.chimeraCore](1.8.2Cores/rsdkv5-540434fce2a4dc18bc6b8fbe44f9721eae85596f-x86_64.chimeraCore)</sub> |
+| [RSDKv5U](https://github.com/ToolAssisted-run/chimera-core-rsdkv5u) | SonicOrigins | 2026-12-11 | <sub>[rsdkv5u-a25747c77df5095fb50171093d9520664634149a-x86_64.chimeraCore](1.8.2Cores/rsdkv5u-a25747c77df5095fb50171093d9520664634149a-x86_64.chimeraCore)</sub> |
+| [ScummVM](https://github.com/ToolAssisted-run/chimera-core-scummvm) | ScummVM | 2026-12-10 | <sub>[scummvm-e07584d09b067827e6077a84dd35521a2bf2f97d-x86_64.chimeraCore](https://github.com/CloakTheLurker/chimera-csx-cores/releases/download/1.8.2Cores-oversize/scummvm-e07584d09b067827e6077a84dd35521a2bf2f97d-x86_64.chimeraCore)</sub> |
+| [SDLPoP](https://github.com/ToolAssisted-run/chimera-core-sdlpop) | PrinceOfPersia | 2026-12-11 | <sub>[sdlpop-d0a67129bca0a256877a350b73a5b8257694ccef-x86_64.chimeraCore](1.8.2Cores/sdlpop-d0a67129bca0a256877a350b73a5b8257694ccef-x86_64.chimeraCore)</sub> |
+| [SDLPoP2](https://github.com/ToolAssisted-run/chimera-core-sdlpop2) | PrinceOfPersia2 | 2026-12-11 | <sub>[sdlpop2-81b38ea890eefb4d0863736ea77da8786d5b8e4f-x86_64.chimeraCore](1.8.2Cores/sdlpop2-81b38ea890eefb4d0863736ea77da8786d5b8e4f-x86_64.chimeraCore)</sub> |
+| [Snes9x](https://github.com/ToolAssisted-run/chimera-core-snes9x) | SNES | 2026-12-11 | <sub>[snes9x-0b4ce2c8c2b77880d386d3d7dd2a0b4aa5034c83-x86_64.chimeraCore](1.8.2Cores/snes9x-0b4ce2c8c2b77880d386d3d7dd2a0b4aa5034c83-x86_64.chimeraCore)</sub> |
+| [Sonic 3 A.I.R.](https://github.com/ToolAssisted-run/chimera-core-sonic3air) | S3AIR | 2026-12-11 | <sub>[sonic3air-564eacb8b9984caea9a86b7d505087a8878d1fe8-x86_64.chimeraCore](1.8.2Cores/sonic3air-564eacb8b9984caea9a86b7d505087a8878d1fe8-x86_64.chimeraCore)</sub> |
+| [Stella](https://github.com/ToolAssisted-run/chimera-core-stella) | A26 | 2026-12-11 | <sub>[stella-3f3948898ac7b9111dc73819066c8e6a840886dd-x86_64.chimeraCore](1.8.2Cores/stella-3f3948898ac7b9111dc73819066c8e6a840886dd-x86_64.chimeraCore)</sub> |
+| [Supermodel](https://github.com/ToolAssisted-run/chimera-core-supermodel) | Model3, Model2, Model1 | 2026-11-28 | <sub>[supermodel-9bc9dac9a8469c8ab6a4ba079357a98a0e282433-x86_64.chimeraCore](1.8.2Cores/supermodel-9bc9dac9a8469c8ab6a4ba079357a98a0e282433-x86_64.chimeraCore)</sub> |
+| [SyndicatFX](https://github.com/ToolAssisted-run/chimera-core-syndicatfx) | Syndicate | 2026-12-11 | <sub>[syndicatfx-102e872ea7d5d00386c5ee1e081eccdb3a4b544c-x86_64.chimeraCore](1.8.2Cores/syndicatfx-102e872ea7d5d00386c5ee1e081eccdb3a4b544c-x86_64.chimeraCore)</sub> |
+| [TheXTech](https://github.com/ToolAssisted-run/chimera-core-thextech) | SMBX | 2026-12-11 | <sub>[thextech-7091d8b827310d169a52eb912db7c535ecbf985e-x86_64.chimeraCore](1.8.2Cores/thextech-7091d8b827310d169a52eb912db7c535ecbf985e-x86_64.chimeraCore)</sub> |
+| [TIC-80](https://github.com/ToolAssisted-run/chimera-core-tic80) | TIC80 | 2026-12-11 | <sub>[tic80-756aa9156afd287d6fd9d79d3f3faf0dffd08b4e-x86_64.chimeraCore](1.8.2Cores/tic80-756aa9156afd287d6fd9d79d3f3faf0dffd08b4e-x86_64.chimeraCore)</sub> |
+| [touchHLE](https://github.com/ToolAssisted-run/chimera-core-touchhle) | iOS | 2026-12-11 | <sub>[touchhle-1c858e15d36d983ffbf130a675f6be42398e66df-x86_64.chimeraCore](1.8.2Cores/touchhle-1c858e15d36d983ffbf130a675f6be42398e66df-x86_64.chimeraCore)</sub> |
+| [UZDoom](https://github.com/ToolAssisted-run/chimera-core-uzdoom) | UZDOOM | 2026-12-12 | <sub>[uzdoom-0a916a0a94408b38f7a1937d051e34ca4c985b7f-x86_64.chimeraCore](1.8.2Cores/uzdoom-0a916a0a94408b38f7a1937d051e34ca4c985b7f-x86_64.chimeraCore)</sub> |
+| [Uzem](https://github.com/ToolAssisted-run/chimera-core-uzem) | UZE | 2026-12-11 | <sub>[uzem-4843c087ba178d113f72dfad5abf295b8a2612cf-x86_64.chimeraCore](1.8.2Cores/uzem-4843c087ba178d113f72dfad5abf295b8a2612cf-x86_64.chimeraCore)</sub> |
+| [VICE](https://github.com/ToolAssisted-run/chimera-core-vice) | C64 | 2026-12-12 | <sub>[vice-9879d5e486377290849725f7636a4730a6370e9a-x86_64.chimeraCore](1.8.2Cores/vice-9879d5e486377290849725f7636a4730a6370e9a-x86_64.chimeraCore)</sub> |
+| [Virtual Jaguar](https://github.com/ToolAssisted-run/chimera-core-virtualjaguar) | JAG, JAGCD | 2026-12-11 | <sub>[virtualjaguar-cbb77329751297b347766afa190ade6cea6b55b4-x86_64.chimeraCore](1.8.2Cores/virtualjaguar-cbb77329751297b347766afa190ade6cea6b55b4-x86_64.chimeraCore)</sub> |
+| [Vita3K](https://github.com/ToolAssisted-run/chimera-core-vita3k) | PSV | 2026-12-03 | <sub>[vita3k-fb59cbc63e9de4b52d2de9347d4c643ecf59364f-x86_64.chimeraCore](1.8.2Cores/vita3k-fb59cbc63e9de4b52d2de9347d4c643ecf59364f-x86_64.chimeraCore)</sub> |
+| [MAME X68000](https://github.com/ToolAssisted-run/chimera-core-x68k) | X68000 | 2026-12-11 | <sub>[x68k-58643f993dda1ac74e40e59c8519f5bede31bfad-x86_64.chimeraCore](1.8.2Cores/x68k-58643f993dda1ac74e40e59c8519f5bede31bfad-x86_64.chimeraCore)</sub> |
+| [XaviXEmu](https://github.com/ToolAssisted-run/chimera-core-xavixemu) | XAVIX | 2026-12-11 | <sub>[xavixemu-b56740afe8e8d8f273df767f4023b30a29327f6d-x86_64.chimeraCore](1.8.2Cores/xavixemu-b56740afe8e8d8f273df767f4023b30a29327f6d-x86_64.chimeraCore)</sub> |
+| [xemu](https://github.com/ToolAssisted-run/chimera-core-xemu) | XBOX | 2026-12-09 | <sub>[xemu-e3b466bc2c60756fea2a23daae520493a7a62621-x86_64.chimeraCore](1.8.2Cores/xemu-e3b466bc2c60756fea2a23daae520493a7a62621-x86_64.chimeraCore)</sub> |
+| [Xenia](https://github.com/ToolAssisted-run/chimera-core-xenia) | X360 | 2026-12-02 | <sub>[xenia-cd1f953db2d4a5694879ad7fba217a4af172a5f7-x86_64.chimeraCore](1.8.2Cores/xenia-cd1f953db2d4a5694879ad7fba217a4af172a5f7-x86_64.chimeraCore)</sub> |
+| [Zeebx](https://github.com/ToolAssisted-run/chimera-core-zeebx) | ZEEBO | 2026-12-11 | <sub>[zeebx-2014f606a276a6677bd60c76ddd4ac77d07156fb-x86_64.chimeraCore](1.8.2Cores/zeebx-2014f606a276a6677bd60c76ddd4ac77d07156fb-x86_64.chimeraCore)</sub> |
+| [ZEsarUX](https://github.com/ToolAssisted-run/chimera-core-zesarux) | ZXN | 2026-12-11 | <sub>[zesarux-58e748d31b6a58260e706b25679285ada8d44bee-x86_64.chimeraCore](1.8.2Cores/zesarux-58e748d31b6a58260e706b25679285ada8d44bee-x86_64.chimeraCore)</sub> |
+
 ## Checked
 
 Every file's SHA-256 equals the digest GitHub recorded for its release asset.
@@ -429,6 +539,12 @@ factory, ares names its 30 systems and MAME Home Systems its nine, and every
 BIOS dump a package declares is legible. The 75 files in the earlier folders
 were not checked again, and neither were Cemu and ScummVM, the same files
 checked with `1.2.0Cores`.
+
+Against the Chimera CSX 1.8.1 release - the latest shipped when this set was
+made - on 2026-12-12, the package and mnemonic contract tests pass 28 of 28
+on all 82 packages, with none failed and none skipped. The code under test
+was the release's own `dll` folder and natives; the test program came from
+the working tree, and no game was run.
 
 ## Licenses
 
